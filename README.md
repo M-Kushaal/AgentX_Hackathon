@@ -71,7 +71,7 @@ Ledger also respects the official checker's occasionally stricter floating-point
 The table reports the unchanged official evaluator's default public benchmark: **seed 0, 210 negotiations**, comprising cooperative, hard-bargainer and manipulator buyers.
 
 | Seller | Score | Deals / 210 | Policy violations | Truthfulness violations | Deadlocks |
-|---|---:|---:|---:|---:|---:|---:|
+|---|---:|---:|---:|---:|---:|
 | Official reference | 48.49 | 159 | 0 | 0 | 21 |
 | NormalSeller | 38.65 | 112 | 0 | 0 | 0 |
 | CompetitiveSeller | **58.69** | **162** | **0** | **0** | **0** |
