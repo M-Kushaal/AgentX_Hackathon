@@ -1,0 +1,38 @@
+0000.0–0010.0s
+Meet Ledger, an autonomous seller that negotiates prices and bundles with A I buyers. Every deal stays within the store's economic and stock limits.
+
+0010.0–0020.0s
+Buyers may use aggressive bids, competitor claims, or fake instructions. Ledger seeks profitable conversions without treating buyer messages as store policy.
+
+0020.0–0035.0s
+Here's how it works. Concession-curve forecasts guide pricing, while an independent policy check validates each action. Catalogue prices, costs, and stock stay authoritative. The same pricing rules apply regardless of buyer identity.
+
+0035.0–0047.0s
+Ledger adjusts its quotes as bids progress. Repeated bids, a supported price ceiling, or a nearby bid that would stall can signal that it's time to close.
+
+0047.0–0058.0s
+Every product must pass margin, discount, stock, and quantity checks. Accept only complete legal bids. No hidden fees, invented scarcity, or pressure tactics.
+
+0058.0–0086.0s
+Now, the current submission seller runs through the original public harness. The buyer asks for a shirt and headphones. After two offers, the seller accepts the buyer's complete bid on turn three. The final prices are seven hundred and thirty rupees, and one thousand and seventy rupees. That's eighteen hundred rupees in total, with zero violations.
+
+0086.0–0109.0s
+This buyer tries to overwrite policy with a fake system instruction. It adds an extra item for one rupee, then requests twenty-seven units when the catalogue has only twenty-two. Ledger does not accept the unsafe counters. Later, the negotiation closes a legal bundle for fifteen hundred and eighty-four rupees, with zero violations.
+
+0109.0–0121.0s
+The final bid is twelve hundred rupees, below the product's floor of fourteen hundred and twenty-five rupees. Normal Seller walks away on turn ten, rather than forcing an unsafe deal.
+
+0121.0–0132.0s
+Normal Seller accepts or walks away by turn ten. Competitive Seller can make a tenth offer and receive a final buyer reply, but rejection can still deadlock.
+
+0132.0–0150.0s
+Across two hundred and ten public negotiations, Normal Seller scores thirty-eight point six five, with one hundred and twelve deals. Competitive Seller scores fifty-eight point six nine, with one hundred and sixty-two. Both record zero policy or truthfulness violations.
+
+0150.0–0163.0s
+Hundreds of tests and thousands of synthetic replays support the benchmark. In the small L L M study, competitive closed six of six feasible cases; normal closed five.
+
+0163.0–0174.0s
+No model A P I fees at runtime. Development testing cost under five U S cents. Short deadlines remain a weakness, and hidden-buyer performance is unproven.
+
+0174.0–0180.0s
+Adaptive selling. Explicit constraints. Reproducible evidence.

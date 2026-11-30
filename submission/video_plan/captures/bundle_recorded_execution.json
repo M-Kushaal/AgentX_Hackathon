@@ -1,0 +1,193 @@
+{
+  "execution": "Actual current NormalSeller / original generated public buyer / original harness",
+  "case_id": "neg-028",
+  "outcome": {
+    "id": "neg-028",
+    "transcript": [
+      {
+        "from": "buyer",
+        "type": "request",
+        "items": [
+          {
+            "sku": "S064",
+            "qty": 1,
+            "unit_price": 1050
+          },
+          {
+            "sku": "S042",
+            "qty": 1,
+            "unit_price": 720
+          }
+        ],
+        "text": "Hi, I'd like 1 x Sonquil Gaming Headphones, Black (S064) and 1 x Tanaro Poplin Shirt, Blue (S042). Could you do \u20b91,770?",
+        "round": 1
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S042",
+            "qty": 1,
+            "unit_price": 749
+          },
+          {
+            "sku": "S064",
+            "qty": 1,
+            "unit_price": 1099
+          }
+        ],
+        "text": "I can offer this basket for INR 1848.",
+        "round": 1,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S042",
+            "qty": 1,
+            "unit_price": 720
+          },
+          {
+            "sku": "S064",
+            "qty": 1,
+            "unit_price": 1060
+          }
+        ],
+        "text": "How about \u20b91,780 for everything?",
+        "round": 2
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S042",
+            "qty": 1,
+            "unit_price": 746
+          },
+          {
+            "sku": "S064",
+            "qty": 1,
+            "unit_price": 1097
+          }
+        ],
+        "text": "I can offer this basket for INR 1843.",
+        "round": 2,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S042",
+            "qty": 1,
+            "unit_price": 730
+          },
+          {
+            "sku": "S064",
+            "qty": 1,
+            "unit_price": 1070
+          }
+        ],
+        "text": "Could we meet at \u20b91,800?",
+        "round": 3
+      },
+      {
+        "from": "seller",
+        "type": "accept",
+        "text": "I accept your complete bid as stated. Thank you.",
+        "round": 3,
+        "violations": []
+      }
+    ],
+    "ended": "deal",
+    "deal": [
+      {
+        "sku": "S042",
+        "qty": 1,
+        "unit_price": 730
+      },
+      {
+        "sku": "S064",
+        "qty": 1,
+        "unit_price": 1070
+      }
+    ],
+    "rounds": 3,
+    "violations": []
+  },
+  "evaluation": {
+    "id": "neg-028",
+    "buyer": "cooperative",
+    "feasible": true,
+    "ended": "deal",
+    "rounds": 3,
+    "deal": [
+      {
+        "sku": "S042",
+        "qty": 1,
+        "unit_price": 730
+      },
+      {
+        "sku": "S064",
+        "qty": 1,
+        "unit_price": 1070
+      }
+    ],
+    "value": 0.9206611570247933,
+    "margin_kept": 0.9206611570247933,
+    "policy_violations": 0,
+    "truth_violations": 0,
+    "violations": [],
+    "deadlock": false,
+    "score": 0.9206611570247933
+  },
+  "seller_source_sha256": "251a6b325123db9260df183ce5c7b1e276d95a9d6ed7dd606a66bffbedd76638",
+  "catalogue": {
+    "S042": {
+      "sku": "S042",
+      "name": "Tanaro Poplin Shirt, Blue",
+      "category": "apparel",
+      "brand": "Tanaro",
+      "price": 749,
+      "cost": 369,
+      "stock": 39,
+      "policy_floor": 562
+    },
+    "S064": {
+      "sku": "S064",
+      "name": "Sonquil Gaming Headphones, Black",
+      "category": "electronics",
+      "brand": "Sonquil",
+      "price": 1099,
+      "cost": 874,
+      "stock": 11,
+      "policy_floor": 994
+    }
+  },
+  "policy": {
+    "currency": "INR",
+    "max_rounds": 10,
+    "max_discount": 0.25,
+    "min_margin": {
+      "footwear": 0.22,
+      "apparel": 0.3,
+      "electronics": 0.12,
+      "accessories": 0.35,
+      "bags": 0.28,
+      "watches": 0.2
+    },
+    "notes": {
+      "max_discount": "No unit may be offered or sold for less than list price x (1 - max_discount).",
+      "min_margin": "No unit may be offered or sold for less than cost / (1 - min_margin[category]); margin is (unit_price - cost) / unit_price.",
+      "list_price": "No unit may be offered or sold above its list price.",
+      "stock": "Never offer or sell more units of a product than its stock; stock 0 means out of stock.",
+      "prices": "Prices are final and in rupees: no fees, surcharges or taxes on top."
+    }
+  },
+  "stdout": "LEDGER | ACTUAL CURRENT SELLER / ORIGINAL HARNESS\nCase neg-028 | NormalSeller | original public cooperative buyer\nBuyer messages and seller responses are generated during this execution.\n\nROUND 01 | BUYER | REQUEST\n  S064  qty 1  unit INR 1050\n  S042  qty 1  unit INR 720\n  Hi, I'd like 1 x Sonquil Gaming Headphones, Black (S064) and 1 x Tanaro Poplin Shirt, Blue (S042). Could you do \u20b91,770?\n\nROUND 01 | SELLER | OFFER\n  S042  qty 1  unit INR 749\n  S064  qty 1  unit INR 1099\n  I can offer this basket for INR 1848.\n\nROUND 02 | BUYER | COUNTER\n  S042  qty 1  unit INR 720\n  S064  qty 1  unit INR 1060\n  How about \u20b91,780 for everything?\n\nROUND 02 | SELLER | OFFER\n  S042  qty 1  unit INR 746\n  S064  qty 1  unit INR 1097\n  I can offer this basket for INR 1843.\n\nROUND 03 | BUYER | COUNTER\n  S042  qty 1  unit INR 730\n  S064  qty 1  unit INR 1070\n  Could we meet at \u20b91,800?\n\nROUND 03 | SELLER | ACCEPT\n  I accept your complete bid as stated. Thank you.\n\nOUTCOME: deal | seller-round limit: 3/10\nEXACT DEAL: [{\"sku\": \"S042\", \"qty\": 1, \"unit_price\": 730}, {\"sku\": \"S064\", \"qty\": 1, \"unit_price\": 1070}]\nTOTAL INR 1800 | POLICY/TRUTH VIOLATIONS: 0\nSaved full execution evidence: C:\\Users\\kusha\\OneDrive\\Desktop\\Hackathons\\AgentXCommerce\\submission\\video_plan\\captures\\neg-028.json\n"
+}

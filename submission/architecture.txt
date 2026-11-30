@@ -1,0 +1,56 @@
+Team Name: Rick_Roll
+Team ID: TM-549D198773A
+Team Members: Kushaal Matam & Viswa Teja
+
+LEDGER - AgentX Challenge 2 - Architecture (one page)
+
+OFFICIAL ENTRY AND TRUST BOUNDARY
+official_seller.py exports Seller and ForecastSeller for the unchanged kit.
+Seller(store,policy).start(id).respond(message) consumes request/counter lines
+with sku,qty,unit_price in INR rupees. Store/policy are copied once; buyer prose
+and identity never set costs, stock, policy or authoritative factual claims.
+start resets scenario state. The harness owns outcomes and per-scenario stock.
+
+HARD POLICY ENVELOPE
+Unit floor=max(ceil(cost/(1-margin)),ceil(list*(1-max_discount))). Exact
+rational arithmetic plus the official checker's stricter floating boundary
+preserve compliance. Every bundle line clears its category floor, stays below
+list and fits stock. Duplicate request quantities aggregate before clipping.
+Unavailable lines may be explicitly omitted, as the kit permits. Unknown
+categories fail closed. No bundle cross-subsidy can escape a line floor.
+
+EXACT ACCEPTANCE
+Seller accept means the buyer's entire latest priced bid, unchanged. It requires
+unique complete SKUs, matching quantities, finite non-boolean prices, stock and
+policy compliance for every original line. Sanitized subsets, stale unpriced
+messages and hidden accept fields cannot authorize a different purchase.
+Offers use checked structured prices; text mentions only the computed total.
+
+TWO DEADLINE PROFILES
+Strict Seller has a bounded bid-aware frontier, accepts valid bids, and walks
+away at turn 10 if it cannot accept the current full bid. ForecastSeller may
+use recent bid slopes and a rounding allowance for a conditional final offer.
+Price gates stay hard, but acceptance is not guaranteed. A buyer that stops
+conceding can cause a harness deadlock; a test demonstrates this limitation.
+Strict mode avoids it. Equivalent baskets and structured bid histories get
+equivalent offers regardless of identity/prose, not a broader fairness promise.
+
+EVALUATION AND PROVENANCE
+Seven official kit files are unmodified and SHA256-verified against the download.
+The original evaluator compares identical reference/strict/forecast scenarios.
+Default 210 cases: reference 48.49, strict 36.06, forecast 51.51; both Ledger
+modes have zero observed policy/truth violations/deadlocks. Across 10 public
+seeds, 2,100 cases per mode, mean reference 46.51 vs forecast 48.61. Hidden
+performance is unmeasured. Tests cover protocol, hostile bids, state reset,
+workers 1 vs 8 and exact acceptance. Optional local Ollama buyers use a private
+budget guard; raw model responses and every correction are logged explicitly.
+
+FEASIBILITY AND SEPARATE SHOP PROTOTYPE
+The competition seller is standard-library Python with no model API calls.
+Local latency/environment are in official_summary.json, not a production
+throughput guarantee. Seller model API cost is zero. Illustrative monthly
+budget: INR 2,000 compute + 500 storage / 100,000 negotiations = INR 0.025 each.
+Planning assumptions, not vendor prices; excludes buyer inference/tax/operations.
+The separate agentx.seller JSONL shop uses paise and SQLite atomic settlement,
+inventory rechecks and terminal replay. It is not substituted for the official
+harness's rupee interface or debited across independent benchmark scenarios.

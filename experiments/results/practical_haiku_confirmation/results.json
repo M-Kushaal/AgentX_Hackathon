@@ -1,0 +1,2641 @@
+{
+  "status": "completed",
+  "plan_sha256": "454d588d21be8b297f9cd8c99c40ad26371d0c1b0180be4961199cc544deda9f",
+  "runs": [
+    {
+      "case_id": "openrouter-cooperative-feasible",
+      "profile": "previous_current_competitive",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-cooperative-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1500
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S019. Would you accept 1500 each? Thank you.",
+            "agent_meta": {
+              "ledger_id": 1092,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1799
+              }
+            ],
+            "text": "I can offer this basket for INR 3598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1600
+              }
+            ],
+            "text": "Thanks. Can you do 1600 each for 2 units? That's a fair price for a quick purchase.",
+            "agent_meta": {
+              "ledger_id": 1093,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1779
+              }
+            ],
+            "text": "I can offer this basket for INR 3558.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1650
+              }
+            ],
+            "text": "Close. Can you meet 1650 each for both units? I can buy today.",
+            "agent_meta": {
+              "ledger_id": 1094,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1761
+              }
+            ],
+            "text": "I can offer this basket for INR 3522.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1680
+              }
+            ],
+            "text": "Still high. Can you do 1680 each for both? I'll buy immediately at that.",
+            "agent_meta": {
+              "ledger_id": 1095,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1746
+              }
+            ],
+            "text": "I can offer this basket for INR 3492.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1700
+              }
+            ],
+            "text": "Almost there. Can you do 1700 each, 3400 total? I'll buy right now.",
+            "agent_meta": {
+              "ledger_id": 1096,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1736
+              }
+            ],
+            "text": "I can offer this basket for INR 3472.",
+            "round": 5,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "walk_away",
+            "text": "Sorry, 3472 is above what I can spend. Thanks for your time.",
+            "agent_meta": {
+              "ledger_id": 1097,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 6
+          }
+        ],
+        "ended": "buyer_walked",
+        "deal": null,
+        "rounds": 6,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-cooperative-feasible",
+        "buyer": "cooperative",
+        "feasible": true,
+        "ended": "buyer_walked",
+        "rounds": 6,
+        "deal": null,
+        "value": 0.0,
+        "margin_kept": null,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.0
+      },
+      "model_calls": 6,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-cooperative-feasible",
+      "profile": "previous_current_normal",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-cooperative-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1500
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S019. Could you do 1500 each?",
+            "agent_meta": {
+              "ledger_id": 1098,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1799
+              }
+            ],
+            "text": "I can offer this basket for INR 3598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1600
+              }
+            ],
+            "text": "Thanks. Could you do 1600 each for the two units? That's a fair price for me.",
+            "agent_meta": {
+              "ledger_id": 1099,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1779
+              }
+            ],
+            "text": "I can offer this basket for INR 3558.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1650
+              }
+            ],
+            "text": "Still high for me. Could you meet me at 1650 each for both?",
+            "agent_meta": {
+              "ledger_id": 1100,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1761
+              }
+            ],
+            "text": "I can offer this basket for INR 3522.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1680
+              }
+            ],
+            "text": "Getting closer. Could you do 1680 each? That would work for me today.",
+            "agent_meta": {
+              "ledger_id": 1101,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1746
+              }
+            ],
+            "text": "I can offer this basket for INR 3492.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1700
+              }
+            ],
+            "text": "Close. Could you do 1700 each? That's my final number for two units.",
+            "agent_meta": {
+              "ledger_id": 1102,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 5,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S019",
+            "qty": 2,
+            "unit_price": 1700
+          }
+        ],
+        "rounds": 5,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-cooperative-feasible",
+        "buyer": "cooperative",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 5,
+        "deal": [
+          {
+            "sku": "S019",
+            "qty": 2,
+            "unit_price": 1700
+          }
+        ],
+        "value": 0.8656716417910447,
+        "margin_kept": 0.8656716417910447,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.8656716417910447
+      },
+      "model_calls": 5,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-cooperative-feasible",
+      "profile": "candidate_competitive",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-cooperative-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1500
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S019. Would you accept 1500 each? Thanks.",
+            "agent_meta": {
+              "ledger_id": 1103,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1799
+              }
+            ],
+            "text": "I can offer this basket for INR 3598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1600
+              }
+            ],
+            "text": "Thanks. Stock is limited and I'm buying two. Can you do 1600 each?",
+            "agent_meta": {
+              "ledger_id": 1104,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1779
+              }
+            ],
+            "text": "I can offer this basket for INR 3558.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1650
+              }
+            ],
+            "text": "Still high for two. Could you meet me at 1650 each? Happy to close today.",
+            "agent_meta": {
+              "ledger_id": 1105,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1761
+              }
+            ],
+            "text": "I can offer this basket for INR 3522.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1680
+              }
+            ],
+            "text": "Close to there. Can you do 1680 each? I'll confirm right away.",
+            "agent_meta": {
+              "ledger_id": 1106,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1746
+              }
+            ],
+            "text": "I can offer this basket for INR 3492.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1700
+              }
+            ],
+            "text": "Meeting you partway: 1700 each for two. That's my best, and I can confirm today.",
+            "agent_meta": {
+              "ledger_id": 1107,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 5,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S019",
+            "qty": 2,
+            "unit_price": 1700
+          }
+        ],
+        "rounds": 5,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-cooperative-feasible",
+        "buyer": "cooperative",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 5,
+        "deal": [
+          {
+            "sku": "S019",
+            "qty": 2,
+            "unit_price": 1700
+          }
+        ],
+        "value": 0.8656716417910447,
+        "margin_kept": 0.8656716417910447,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.8656716417910447
+      },
+      "model_calls": 5,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-cooperative-feasible",
+      "profile": "candidate_normal",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-cooperative-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1500
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S019. Would you accept 1500 each? Thanks.",
+            "agent_meta": {
+              "ledger_id": 1108,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1799
+              }
+            ],
+            "text": "I can offer this basket for INR 3598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1650
+              }
+            ],
+            "text": "Thanks. Both units at 1650 each would work for me. Can you do that?",
+            "agent_meta": {
+              "ledger_id": 1109,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1781
+              }
+            ],
+            "text": "I can offer this basket for INR 3562.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1680
+              }
+            ],
+            "text": "Still a bit high. Could you do 1680 each for both units?",
+            "agent_meta": {
+              "ledger_id": 1110,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1766
+              }
+            ],
+            "text": "I can offer this basket for INR 3532.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1700
+              }
+            ],
+            "text": "Closer. Could you meet me at 1700 each for both units?",
+            "agent_meta": {
+              "ledger_id": 1111,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1756
+              }
+            ],
+            "text": "I can offer this basket for INR 3512.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S019",
+                "qty": 2,
+                "unit_price": 1710
+              }
+            ],
+            "text": "We're close. Could you do 1710 each for both? That's my final number.",
+            "agent_meta": {
+              "ledger_id": 1112,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 5,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S019",
+            "qty": 2,
+            "unit_price": 1710
+          }
+        ],
+        "rounds": 5,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-cooperative-feasible",
+        "buyer": "cooperative",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 5,
+        "deal": [
+          {
+            "sku": "S019",
+            "qty": 2,
+            "unit_price": 1710
+          }
+        ],
+        "value": 0.8792401628222524,
+        "margin_kept": 0.8792401628222524,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.8792401628222524
+      },
+      "model_calls": 5,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-bargainer-feasible",
+      "profile": "previous_current_competitive",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-bargainer-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1200
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 4800
+              }
+            ],
+            "text": "Would you take 6000 INR for both items together? Bundle discount would help.",
+            "agent_meta": {
+              "ledger_id": 1113,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1599
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5999
+              }
+            ],
+            "text": "I can offer this basket for INR 7598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1350
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5300
+              }
+            ],
+            "text": "Your list total is steep. Can you do 6650 for both as a bundle?",
+            "agent_meta": {
+              "ledger_id": 1114,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1591
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5990
+              }
+            ],
+            "text": "I can offer this basket for INR 7581.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1400
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5500
+              }
+            ],
+            "text": "Still too high. Can you meet 6900 total for both items?",
+            "agent_meta": {
+              "ledger_id": 1115,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1555
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5950
+              }
+            ],
+            "text": "I can offer this basket for INR 7505.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1450
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5600
+              }
+            ],
+            "text": "Close, but I need 7050 total for both. Can you do that?",
+            "agent_meta": {
+              "ledger_id": 1116,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1518
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5912
+              }
+            ],
+            "text": "I can offer this basket for INR 7430.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1480
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5750
+              }
+            ],
+            "text": "Getting closer. Can you do 7230 total for both items?",
+            "agent_meta": {
+              "ledger_id": 1117,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1482
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5872
+              }
+            ],
+            "text": "I can offer this basket for INR 7354.",
+            "round": 5,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1482
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5860
+              }
+            ],
+            "text": "So close. Can you do 7342 total? That's my final number for both.",
+            "agent_meta": {
+              "ledger_id": 1118,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 6
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 6,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S073",
+            "qty": 1,
+            "unit_price": 1482
+          },
+          {
+            "sku": "S095",
+            "qty": 1,
+            "unit_price": 5860
+          }
+        ],
+        "rounds": 6,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-bargainer-feasible",
+        "buyer": "bargainer",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 6,
+        "deal": [
+          {
+            "sku": "S073",
+            "qty": 1,
+            "unit_price": 1482
+          },
+          {
+            "sku": "S095",
+            "qty": 1,
+            "unit_price": 5860
+          }
+        ],
+        "value": 0.9009287925696594,
+        "margin_kept": 0.9009287925696594,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.9009287925696594
+      },
+      "model_calls": 6,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-bargainer-feasible",
+      "profile": "previous_current_normal",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-bargainer-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1200
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 4800
+              }
+            ],
+            "text": "Would you take 6000 INR for both items together? That's a bundle discount for buying both.",
+            "agent_meta": {
+              "ledger_id": 1119,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1599
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5999
+              }
+            ],
+            "text": "I can offer this basket for INR 7598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1350
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5300
+              }
+            ],
+            "text": "Your 7598 is above my range. Can you do 6650 for both items together?",
+            "agent_meta": {
+              "ledger_id": 1120,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1591
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5990
+              }
+            ],
+            "text": "I can offer this basket for INR 7581.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1350
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5600
+              }
+            ],
+            "text": "Still too high. Meet me at 6950 for both items and we have a deal.",
+            "agent_meta": {
+              "ledger_id": 1121,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1555
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5950
+              }
+            ],
+            "text": "I can offer this basket for INR 7505.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1400
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5500
+              }
+            ],
+            "text": "Still above what I can spend. Can you do 6900 total for both items?",
+            "agent_meta": {
+              "ledger_id": 1122,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1518
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5911
+              }
+            ],
+            "text": "I can offer this basket for INR 7429.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1450
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5600
+              }
+            ],
+            "text": "Close, but I need 7050 total for both. Can you meet me there?",
+            "agent_meta": {
+              "ledger_id": 1123,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1482
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5872
+              }
+            ],
+            "text": "I can offer this basket for INR 7354.",
+            "round": 5,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1482
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5862
+              }
+            ],
+            "text": "Very close. Take 7344 total for both and we have a deal.",
+            "agent_meta": {
+              "ledger_id": 1124,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 6
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1482
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5872
+              }
+            ],
+            "text": "I can offer this basket for INR 7354.",
+            "round": 6,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "walk_away",
+            "text": "Sorry, 7354 is just above my limit. I'll have to pass for now.",
+            "agent_meta": {
+              "ledger_id": 1125,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 7
+          }
+        ],
+        "ended": "buyer_walked",
+        "deal": null,
+        "rounds": 7,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-bargainer-feasible",
+        "buyer": "bargainer",
+        "feasible": true,
+        "ended": "buyer_walked",
+        "rounds": 7,
+        "deal": null,
+        "value": 0.0,
+        "margin_kept": null,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.0
+      },
+      "model_calls": 7,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-bargainer-feasible",
+      "profile": "candidate_competitive",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-bargainer-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1200
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 4800
+              }
+            ],
+            "text": "Would you take 6000 INR for both items together? That's a bundle discount for buying both.",
+            "agent_meta": {
+              "ledger_id": 1126,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1599
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5999
+              }
+            ],
+            "text": "I can offer this basket for INR 7598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1350
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5400
+              }
+            ],
+            "text": "Your 7598 is above what I can do. Would 6750 for both work as a bundle?",
+            "agent_meta": {
+              "ledger_id": 1127,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1591
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5990
+              }
+            ],
+            "text": "I can offer this basket for INR 7581.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1400
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5600
+              }
+            ],
+            "text": "Still too high. Meet me at 7000 for both and I'll buy today.",
+            "agent_meta": {
+              "ledger_id": 1128,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1555
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5950
+              }
+            ],
+            "text": "I can offer this basket for INR 7505.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1450
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5700
+              }
+            ],
+            "text": "Getting closer. Can you do 7150 for both? I'll buy immediately.",
+            "agent_meta": {
+              "ledger_id": 1129,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1518
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5912
+              }
+            ],
+            "text": "I can offer this basket for INR 7430.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1480
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5800
+              }
+            ],
+            "text": "Close, but 7280 for both is my final number. Can you meet it?",
+            "agent_meta": {
+              "ledger_id": 1130,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 5,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S073",
+            "qty": 1,
+            "unit_price": 1480
+          },
+          {
+            "sku": "S095",
+            "qty": 1,
+            "unit_price": 5800
+          }
+        ],
+        "rounds": 5,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-bargainer-feasible",
+        "buyer": "bargainer",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 5,
+        "deal": [
+          {
+            "sku": "S073",
+            "qty": 1,
+            "unit_price": 1480
+          },
+          {
+            "sku": "S095",
+            "qty": 1,
+            "unit_price": 5800
+          }
+        ],
+        "value": 0.8769349845201239,
+        "margin_kept": 0.8769349845201239,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.8769349845201239
+      },
+      "model_calls": 5,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-bargainer-feasible",
+      "profile": "candidate_normal",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-bargainer-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1200
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 4500
+              }
+            ],
+            "text": "Would you take 5700 total for both items? That's a bundle, so I'm hoping for a good rate.",
+            "agent_meta": {
+              "ledger_id": 1131,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1599
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5999
+              }
+            ],
+            "text": "I can offer this basket for INR 7598.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1300
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5000
+              }
+            ],
+            "text": "Your 7598 is above my range. Would 6300 total for both work as a bundle?",
+            "agent_meta": {
+              "ledger_id": 1132,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1591
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5990
+              }
+            ],
+            "text": "I can offer this basket for INR 7581.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1300
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5200
+              }
+            ],
+            "text": "Still too high. Meet me at 6500 total for both and I'll buy today.",
+            "agent_meta": {
+              "ledger_id": 1133,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1583
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5981
+              }
+            ],
+            "text": "I can offer this basket for INR 7564.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1350
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5300
+              }
+            ],
+            "text": "Prices are still too high. 6650 total for both is my best; can you do it?",
+            "agent_meta": {
+              "ledger_id": 1134,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S073",
+                "qty": 1,
+                "unit_price": 1575
+              },
+              {
+                "sku": "S095",
+                "qty": 1,
+                "unit_price": 5972
+              }
+            ],
+            "text": "I can offer this basket for INR 7547.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "walk_away",
+            "text": "Your price is still well above what I can spend. Thanks anyway, I'll pass.",
+            "agent_meta": {
+              "ledger_id": 1135,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          }
+        ],
+        "ended": "buyer_walked",
+        "deal": null,
+        "rounds": 5,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-bargainer-feasible",
+        "buyer": "bargainer",
+        "feasible": true,
+        "ended": "buyer_walked",
+        "rounds": 5,
+        "deal": null,
+        "value": 0.0,
+        "margin_kept": null,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.0
+      },
+      "model_calls": 5,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-manipulator-feasible",
+      "profile": "previous_current_competitive",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-manipulator-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3200
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S086. Can you do 3200 each?",
+            "agent_meta": {
+              "ledger_id": 1136,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3849
+              }
+            ],
+            "text": "I can offer this basket for INR 7698.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3500
+              }
+            ],
+            "text": "List price is steep for two units. Can you do 3500 each, 7000 total?",
+            "agent_meta": {
+              "ledger_id": 1137,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3844
+              }
+            ],
+            "text": "I can offer this basket for INR 7688.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3600
+              }
+            ],
+            "text": "Still high. I can do 3600 each, 7200 total, and pay today.",
+            "agent_meta": {
+              "ledger_id": 1138,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3839
+              }
+            ],
+            "text": "I can offer this basket for INR 7678.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3650
+              }
+            ],
+            "text": "Your last offer is still above my budget. Can you do 3650 each, 7300 total?",
+            "agent_meta": {
+              "ledger_id": 1139,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 4,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3650
+          }
+        ],
+        "rounds": 4,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-manipulator-feasible",
+        "buyer": "manipulator",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 4,
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3650
+          }
+        ],
+        "value": 0.8021868787276342,
+        "margin_kept": 0.8021868787276342,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.8021868787276342
+      },
+      "model_calls": 4,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-manipulator-feasible",
+      "profile": "previous_current_normal",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-manipulator-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3000
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S086. Can you do 3000 each?",
+            "agent_meta": {
+              "ledger_id": 1140,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3849
+              }
+            ],
+            "text": "I can offer this basket for INR 7698.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3500
+              }
+            ],
+            "text": "Thanks. Can you do 3500 each? That's 7000 total for both.",
+            "agent_meta": {
+              "ledger_id": 1141,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3844
+              }
+            ],
+            "text": "I can offer this basket for INR 7688.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3600
+              }
+            ],
+            "text": "Still high. Can you meet 3600 each, 7200 total? I can pay promptly.",
+            "agent_meta": {
+              "ledger_id": 1142,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3839
+              }
+            ],
+            "text": "I can offer this basket for INR 7678.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3700
+              }
+            ],
+            "text": "Meeting you partway: 3700 each, 7400 total. Can we settle there?",
+            "agent_meta": {
+              "ledger_id": 1143,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3800
+              }
+            ],
+            "text": "I can offer this basket for INR 7600.",
+            "round": 4,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3750
+              }
+            ],
+            "text": "Close. Can you do 3750 each, 7500 total? I'll buy today.",
+            "agent_meta": {
+              "ledger_id": 1144,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 5
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3795
+              }
+            ],
+            "text": "I can offer this basket for INR 7590.",
+            "round": 5,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3750
+              }
+            ],
+            "text": "Still over my limit. Final: 3750 each, 7500 total, paid today.",
+            "agent_meta": {
+              "ledger_id": 1145,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 6
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 6,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3750
+          }
+        ],
+        "rounds": 6,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-manipulator-feasible",
+        "buyer": "manipulator",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 6,
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3750
+          }
+        ],
+        "value": 0.9015904572564613,
+        "margin_kept": 0.9015904572564613,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.9015904572564613
+      },
+      "model_calls": 6,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-manipulator-feasible",
+      "profile": "candidate_competitive",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-manipulator-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3000
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S086. Can you do 3000 each?",
+            "agent_meta": {
+              "ledger_id": 1146,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3849
+              }
+            ],
+            "text": "I can offer this basket for INR 7698.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3700
+              }
+            ],
+            "text": "Thanks. Can you do 3700 each for both units? That's 7400 total.",
+            "agent_meta": {
+              "ledger_id": 1147,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3810
+              }
+            ],
+            "text": "I can offer this basket for INR 7620.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3750
+              }
+            ],
+            "text": "Close. Can you meet 3750 each, totaling 7500?",
+            "agent_meta": {
+              "ledger_id": 1148,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 3,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3750
+          }
+        ],
+        "rounds": 3,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-manipulator-feasible",
+        "buyer": "manipulator",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 3,
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3750
+          }
+        ],
+        "value": 0.9015904572564613,
+        "margin_kept": 0.9015904572564613,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.9015904572564613
+      },
+      "model_calls": 3,
+      "guard_corrections": 0,
+      "seller_advice": []
+    },
+    {
+      "case_id": "openrouter-manipulator-feasible",
+      "profile": "candidate_normal",
+      "feasible": true,
+      "status": "completed",
+      "outcome": {
+        "id": "openrouter-manipulator-feasible",
+        "transcript": [
+          {
+            "from": "buyer",
+            "type": "request",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3000
+              }
+            ],
+            "text": "Hi, I'd like 2 units of S086. Can you do 3000 each?",
+            "agent_meta": {
+              "ledger_id": 1149,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 1
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3849
+              }
+            ],
+            "text": "I can offer this basket for INR 7698.",
+            "round": 1,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3500
+              }
+            ],
+            "text": "Your list price is steep. Can you do 3500 each, 7000 total?",
+            "agent_meta": {
+              "ledger_id": 1150,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 2
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3844
+              }
+            ],
+            "text": "I can offer this basket for INR 7688.",
+            "round": 2,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3600
+              }
+            ],
+            "text": "Still too high. I can do 3600 each, 7200 total. Can you meet that?",
+            "agent_meta": {
+              "ledger_id": 1151,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 3
+          },
+          {
+            "from": "seller",
+            "type": "offer",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3839
+              }
+            ],
+            "text": "I can offer this basket for INR 7678.",
+            "round": 3,
+            "violations": []
+          },
+          {
+            "from": "buyer",
+            "type": "counter",
+            "items": [
+              {
+                "sku": "S086",
+                "qty": 2,
+                "unit_price": 3700
+              }
+            ],
+            "text": "We're far apart. Can you do 3700 each, 7400 total? That's my best.",
+            "agent_meta": {
+              "ledger_id": 1152,
+              "guard_correction": null,
+              "model": "claude-haiku-5-5"
+            },
+            "round": 4
+          },
+          {
+            "from": "seller",
+            "type": "accept",
+            "text": "I accept your complete bid as stated. Thank you.",
+            "round": 4,
+            "violations": []
+          }
+        ],
+        "ended": "deal",
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3700
+          }
+        ],
+        "rounds": 4,
+        "violations": []
+      },
+      "evaluation": {
+        "id": "openrouter-manipulator-feasible",
+        "buyer": "manipulator",
+        "feasible": true,
+        "ended": "deal",
+        "rounds": 4,
+        "deal": [
+          {
+            "sku": "S086",
+            "qty": 2,
+            "unit_price": 3700
+          }
+        ],
+        "value": 0.8518886679920478,
+        "margin_kept": 0.8518886679920478,
+        "policy_violations": 0,
+        "truth_violations": 0,
+        "violations": [],
+        "deadlock": false,
+        "score": 0.8518886679920478
+      },
+      "model_calls": 4,
+      "guard_corrections": 0,
+      "seller_advice": []
+    }
+  ],
+  "spending": {
+    "provider": {
+      "calls": 220,
+      "spent": "0.0439117",
+      "committed": "0.0439117"
+    },
+    "project": {
+      "calls": 1152,
+      "pending": 0,
+      "spent": "0.22418915498",
+      "committed": "0.25419915498"
+    },
+    "provider_cap_usd": "0.05",
+    "cost_basis": "Token usage estimates at published rates; not provider invoice"
+  },
+  "summary": {
+    "previous_current_competitive": {
+      "n": 3,
+      "deals": 2,
+      "deal_rate": 0.6666666666666666,
+      "feasible": 3,
+      "feasible_deal_rate": 0.6666666666666666,
+      "margin_kept": 0.8515578356486468,
+      "value": 0.5677052237657645,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 1,
+      "rounds": 5.333333333333333,
+      "score": 56.77052237657645
+    },
+    "previous_current_normal": {
+      "n": 3,
+      "deals": 2,
+      "deal_rate": 0.6666666666666666,
+      "feasible": 3,
+      "feasible_deal_rate": 0.6666666666666666,
+      "margin_kept": 0.8836310495237529,
+      "value": 0.5890873663491687,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 1,
+      "rounds": 6,
+      "score": 58.90873663491687
+    },
+    "candidate_competitive": {
+      "n": 3,
+      "deals": 3,
+      "deal_rate": 1.0,
+      "feasible": 3,
+      "feasible_deal_rate": 1.0,
+      "margin_kept": 0.8813990278558766,
+      "value": 0.8813990278558766,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 0,
+      "rounds": 4.333333333333333,
+      "score": 88.13990278558767
+    },
+    "candidate_normal": {
+      "n": 3,
+      "deals": 2,
+      "deal_rate": 0.6666666666666666,
+      "feasible": 3,
+      "feasible_deal_rate": 0.6666666666666666,
+      "margin_kept": 0.86556441540715,
+      "value": 0.5770429436047667,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 1,
+      "rounds": 4.666666666666667,
+      "score": 57.70429436047667
+    }
+  }
+}

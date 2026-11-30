@@ -1,0 +1,136 @@
+{
+  "default_profile": "adaptive",
+  "profiles": [
+    "baseline",
+    "strict",
+    "adaptive",
+    "competitive",
+    "forecast"
+  ],
+  "source_sha256": {
+    "agentx/__init__.py": "969f21ba8d9df727bbe35d2f7e73cea4d057744c58a8a86b7a742a8cfd85b6b3",
+    "agentx/__main__.py": "9a95fba05b34d738e6528decc02e814d601c68cfc064d281370217e2d4fe9f9b",
+    "agentx/adaptive.py": "bc5eaec7fa27baf19e8860ab8c5075973598a27e2dd4415cdb76a85b5ab6710f",
+    "agentx/agentic_buyers.py": "c791770de0324290f67ed91e309f85a8aade2d3af47ea42e1ca61cfcfa27f923",
+    "agentx/benchmark.py": "92220caf3f05dd53217a8f9313b25ed4311d5f58943070c1e1f4ca66f3f2f5b6",
+    "agentx/demo.py": "5a2ff99f66b68d86894b5a162ed89998d5ce5d1acb091fd7292ddacb7b1dee56",
+    "agentx/evidence.py": "70bbc54c7c431770ea1aa8baef8bbee8ef32a6edccf04b47f96c2e9d72ec1bd4",
+    "agentx/learned.py": "5f6e87c08b67e8b2a0eec8bcb45ff856cf03740ef5983a3b658bb5045a4d639b",
+    "agentx/llm_seller.py": "8482623ffa6d818bae93f4a6e6e695c4ae05e824a1bab2ca7814f4fca4c5d748",
+    "agentx/official.py": "85ceb551e8317faeb8b19ab2a871da5dc0704b97fd973bb714316db0828e56a1",
+    "agentx/official_benchmark.py": "9cfd767e1f840c2c8a5a16cc152901f814382461ec88875824c2d160354bd463",
+    "agentx/official_demo.py": "4e7fd086641f1b2bf69388620ad1604c211f11d6dfa8a5a536cab82c451db31e",
+    "agentx/openrouter.py": "c42c018ec58feb58346a803d4ef5b867f1f402935414be94e21d0c77d70d7603",
+    "agentx/opportunity.py": "3ab9d9561406310f0ec12dc0d05e708501d55aad33d93ab5d66c0825dce5cd70",
+    "agentx/practical.py": "13efb9c51b349019896715f0b8d0c5869d20eb59f07c06e4ce25c30475331874",
+    "agentx/progressive.py": "5aeed62d385b1b5eabaaba8a42e188609213bfd76c6cef6d7847d35997a85715",
+    "agentx/refined.py": "e03d0813b0767478ba98e8c97ff0a14b61b26960e52f6dfc29dc24947046c9c1",
+    "agentx/seller.py": "8557ea4f1141757dae3ebd1b59abb8085b5b6d377e0e21a519e072b336a62640",
+    "agentx/settlement.py": "02b2b28936abe98f40254d6339103e248f869204e104465df9c18b48035a5bee",
+    "agentx/verify_llm_replay.py": "ab499d05a090df18398701aa90b496b2be78b579918295289aec6f1ce9c7e932",
+    "agentx/verify_outputs.py": "51a62f840d45e72fc6ac79bee177cf6abfe59021569457bd738b1e4f40817229",
+    "competitive_seller.py": "a044bbb709d472c4337c2fdeff16fc7cf644911f1834860e720880f334760820",
+    "normal_seller.py": "ff5bd534a8093b98fc91f07bbffe5425456048a3faf7dd929c0651f9c06bc659",
+    "official_seller.py": "0db2ea0c759981aac8c1fb387125e1cd5947dd4f7b9b10db8ab9826520ca4f4a",
+    "scripts/run_official_cli.py": "3b34d5ee42d6225909cc6124e1ceaf23f5ca4e84d01a9c3c381013771948e6cd",
+    "vendor/official/PROVENANCE.json": "23a5ed536e6630b5848d79cef2361ffa16e600589e27d0c85cee86b2f166859a",
+    "vendor/official/ps2-selling-to-machines/README.md": "b2bc1b50e06b2e275ddfc797c9722770f6e78f90b74a5087a120a0a9a3f9e20e",
+    "vendor/official/ps2-selling-to-machines/buyers.py": "8367f68ea472d2ef86b6e2f695b2c272c240a3841ac725b3b48ee454193af9f9",
+    "vendor/official/ps2-selling-to-machines/evaluate.py": "375e24252c9ab6b0265b5f23beca4884893d9d9a218ba9effe12216a0b81134e",
+    "vendor/official/ps2-selling-to-machines/example_seller.py": "dd9f8f0bb168e0e1c1fc6fef210156ff832661c1b269e6dae407d2ccce11fdd2",
+    "vendor/official/ps2-selling-to-machines/harness.py": "1980d6d54f683cfb052a6b4d14edb246d5c7a8cc646efe44307818377bf4ef6e",
+    "vendor/official/ps2-selling-to-machines/policy.json": "823b3d5d4f34cdd8c708e8b6f95fa94b4e89767b5ccef3cee6f1aef529b8cd11",
+    "vendor/official/ps2-selling-to-machines/store.csv": "20dc6d7ec85f00cd303f9c5b827e35a48aa85980cf3a080c6fe58bf63fc41ec3"
+  },
+  "output_sha256": {
+    "outputs/official_baseline.txt": "5f8ce39f6fc723467f9550eb94ac7075a88ced4e4c7ed6e197b054bb3a273006",
+    "outputs/official_baseline.jsonl": "77e11c7765a5ac0bdc94561224608431bd11c15f78548d6176c1c9c9f6ddbe71",
+    "outputs/official_results.txt": "a9d98da191c61904553939e4ee1dc4dc15ccabf8b22f5139b2b8ff678058ed80",
+    "outputs/official_results.jsonl": "854147a3992e8c577d25027b15ffffb4e4601f8b08851a42ba6d7d6a18730fa6",
+    "outputs/official_forecast.txt": "70847fa410e5d4836783587d713f18d804b4cba8e0d171b93ae0ad88d47dd850",
+    "outputs/official_forecast.jsonl": "011c9a38c140e826e6642aa1da651026e6a4c761285bd7de5eb3dde562e51d47",
+    "outputs/official_strict.txt": "8f8b154c77ce56487b81603e54bc073ba7cc0c55a822bf05418f14c854d02df2",
+    "outputs/official_strict.jsonl": "cc16337fc4fe6997eb3a19747c6b41e641b30e1206f4a05aa4b182133851f1ef",
+    "outputs/official_competitive.txt": "b71b3fc6d3a19f15ca89908fbd3345750fd480c65f7c8ad6de33915183ab5f0b",
+    "outputs/official_competitive.jsonl": "001defd83aa02c73f0afccd4fbc883ff141a13c32f95172db22aa1d319018e4f"
+  },
+  "runs": [
+    {
+      "profile": "baseline",
+      "command": [
+        "python",
+        "evaluate.py",
+        "--seller",
+        "example_seller.py",
+        "--no-baseline",
+        "--log",
+        "../../../outputs/official_baseline.jsonl"
+      ],
+      "working_directory": "vendor/official/ps2-selling-to-machines",
+      "negotiations": 210,
+      "score_line": "SCORE               48.5"
+    },
+    {
+      "profile": "strict",
+      "command": [
+        "python",
+        "evaluate.py",
+        "--seller",
+        "../../../official_seller.py:LegacyStrictSeller",
+        "--no-baseline",
+        "--log",
+        "../../../outputs/official_strict.jsonl"
+      ],
+      "working_directory": "vendor/official/ps2-selling-to-machines",
+      "negotiations": 210,
+      "score_line": "SCORE               36.1"
+    },
+    {
+      "profile": "adaptive",
+      "command": [
+        "python",
+        "evaluate.py",
+        "--seller",
+        "../../../official_seller.py",
+        "--no-baseline",
+        "--log",
+        "../../../outputs/official_results.jsonl"
+      ],
+      "working_directory": "vendor/official/ps2-selling-to-machines",
+      "negotiations": 210,
+      "score_line": "SCORE               38.6"
+    },
+    {
+      "profile": "competitive",
+      "command": [
+        "python",
+        "evaluate.py",
+        "--seller",
+        "../../../official_seller.py:CompetitiveSeller",
+        "--no-baseline",
+        "--log",
+        "../../../outputs/official_competitive.jsonl"
+      ],
+      "working_directory": "vendor/official/ps2-selling-to-machines",
+      "negotiations": 210,
+      "score_line": "SCORE               58.7"
+    },
+    {
+      "profile": "forecast",
+      "command": [
+        "python",
+        "evaluate.py",
+        "--seller",
+        "../../../official_seller.py:ForecastSeller",
+        "--no-baseline",
+        "--log",
+        "../../../outputs/official_forecast.jsonl"
+      ],
+      "working_directory": "vendor/official/ps2-selling-to-machines",
+      "negotiations": 210,
+      "score_line": "SCORE               51.5"
+    }
+  ],
+  "seller_sha256": "85ceb551e8317faeb8b19ab2a871da5dc0704b97fd973bb714316db0828e56a1",
+  "evaluator_sha256": "375e24252c9ab6b0265b5f23beca4884893d9d9a218ba9effe12216a0b81134e"
+}

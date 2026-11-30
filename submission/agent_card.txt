@@ -1,0 +1,12 @@
+Team Name: Rick_Roll
+Team ID: TM-549D198773A
+Team Members: Kushaal Matam & Viswa Teja
+
+Ledger - AgentX Challenge2
+Entry: normal_seller.py (normal) / competitive_seller.py (final buyer response allowed)
+Method: agentx/practical.py; forecasts from public bid history, bounded early closing, per-line policy gates, quantity recovery, stationary-buyer closing.
+Official evaluate.py seed0: normal38.6496, competitive58.6915;112/162 deals out of210.
+Fresh validation:1470 public +2880 varied-style cases per profile; report experiments/results/practical_validation_final/results.json.
+Zero observed policy/truth violations and deadlocks in these current runs; competitive can still deadlock if a final offer is rejected.
+Reference remains stronger on rapid/mixed deadline stress suites. Fresh Haiku5.5 validation plus confirmation: competitive6/6 feasible deals, normal5/6; small sample, not organizer results. Native testing estimated USD0.0439117 and is stopped.
+Current architecture and narrated demo are prepared. Final repository push/access and portal submission remain outstanding.

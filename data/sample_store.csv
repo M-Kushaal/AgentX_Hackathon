@@ -1,0 +1,8 @@
+product_id,name,category,price_cents,cost_cents,stock
+SHOE-01,Everyday Runner,footwear,249900,140000,40
+SHOE-02,Trail Runner,footwear,399900,230000,25
+SOCK-01,Cotton Socks,accessories,29900,10000,100
+BAG-01,Daypack,accessories,149900,70000,30
+TEE-01,Cotton Tee,clothing,79900,35000,60
+TEE-02,Performance Tee,clothing,129900,60000,45
+OOS-01,Sold Out Runner,footwear,199900,100000,0

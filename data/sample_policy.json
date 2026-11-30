@@ -1,0 +1,6 @@
+{
+  "fixture_notice": "Synthetic local fixture, not the official Rezolve starter kit",
+  "margin_definition": "profit_over_revenue",
+  "max_discount": "0.25",
+  "min_margin": {"footwear": "0.20", "accessories": "0.30", "clothing": "0.25"}
+}

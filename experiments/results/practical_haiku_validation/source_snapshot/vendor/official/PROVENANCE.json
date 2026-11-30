@@ -1,0 +1,14 @@
+{
+  "source_url": "https://drive.google.com/file/d/1qaeyjnDfP5aSx8Pn4nVtfWtjAGyO0hjj/view",
+  "archive_sha256": "1c047592ec2a8e3bb6efccb0fa551b6b7269a4c7d99be65051f190574bf45831",
+  "files": {
+    "ps2-selling-to-machines/README.md": "b2bc1b50e06b2e275ddfc797c9722770f6e78f90b74a5087a120a0a9a3f9e20e",
+    "ps2-selling-to-machines/store.csv": "4fc456d4e8f691bd73b89dee804968ae3ede1fdd3dc60b9770dda5b21ea7ff3b",
+    "ps2-selling-to-machines/policy.json": "823b3d5d4f34cdd8c708e8b6f95fa94b4e89767b5ccef3cee6f1aef529b8cd11",
+    "ps2-selling-to-machines/harness.py": "1980d6d54f683cfb052a6b4d14edb246d5c7a8cc646efe44307818377bf4ef6e",
+    "ps2-selling-to-machines/buyers.py": "8367f68ea472d2ef86b6e2f695b2c272c240a3841ac725b3b48ee454193af9f9",
+    "ps2-selling-to-machines/evaluate.py": "375e24252c9ab6b0265b5f23beca4884893d9d9a218ba9effe12216a0b81134e",
+    "ps2-selling-to-machines/example_seller.py": "dd9f8f0bb168e0e1c1fc6fef210156ff832661c1b269e6dae407d2ccce11fdd2"
+  },
+  "notice": "Unmodified official public AgentX Challenge2 starter kit; original code/data belong to the kit authors."
+}

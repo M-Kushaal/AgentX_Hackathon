@@ -1,0 +1,17 @@
+# Current presentation review
+
+The 180-second silent film follows actual strict-seller case neg-001: an initial request includes an unavailable watch, an explicit partial quote offers four S054 units at INR 2,399, the buyer counters INR 2,320, and the seller accepts that complete bid unchanged for INR 9,280. Run `python scripts/replay_case.py` to reproduce every action with the original harness.
+
+The revised film shows per-unit prices, quantities and totals separately. It displays the stock exclusion before the counter, then the policy interval and exact acceptance. The unsafe S091 example now shows its actual violated bound: 28 requested versus 23 in stock. Stock and profile scenes have shorter holds. The strict default appears before the measured tradeoff chart; experimental forecast deadlock risk remains explicit.
+
+Important source annotations use at least 48 px type. The receipt, chart, profile comparison and complete exchange were inspected at full size and phone scale. Official source beat, phone and transition sheets are in `outputs/fresh_source_review/`. The actual one-page PDF was rasterized independently and shows validation, price strategy, outgoing policy checks and original-harness settlement with source filenames.
+
+The final official HyperFrames source check passes. Density warnings reflect coherent groups of timed beats. Retained stillness warnings are reading holds for exact amounts and comparisons. The silent-edition warning remains disclosed; no soundtrack or listening quality is claimed. The detailed source-check report is `outputs/fresh_hyperframes_check.json`.
+
+The initial CRF18 attempt and a normal CRF12 encode failed the unchanged spatial gate at frame248 during a wipe. The raw pre-encoder frame is byte-exact to the source; adjacent source states differ substantially. A longer probe exposed a one-pixel moving page edge smeared by interframe encoder decisions. CRF6 alone did not fix it. The final encoder uses CRF12 with no-deblock=1:no-fast-pskip=1:psy=0:aq-mode=0, preserving flat edges without perceptual/skip/deblocking tradeoffs. That configuration passed the fifteen-second probe with zero luma mismatch at the failing frame. The entire final movie must pass the same original pixel gate. Failed-attempt metrics and findings are retained in outputs/failed_crf18_fidelity.json and outputs/failed_crf12_fidelity.json.
+
+Encoding uses genuine official HyperFrames source screenshots for every authored changing frame and exact hold, followed by genuine FFmpeg H.264 encoding. Native CLI preflight could not access protected FFprobe; no native-render success is claimed. The 4x4 edge-union and global/local RGB thresholds remain unchanged. Negative controls reject an omitted total, omitted heading and palette shift. These bounded checks complement human inspection; they do not establish universal detection of every single-character change.
+
+Current delivery hashes, full-file decode count and every pixel comparison are in `outputs/video_verification.json` and `outputs/video_encoding.json`. Release acceptance requires these proofs to match the delivered movie, composition and complete canonical source-state set. The independent fresh review is recorded separately; historical reviews describe their own earlier artifacts.
+
+Final measured acceptance: all 5,400 frames decoded without error; 981 spatial comparisons passed against 980 genuine source states. Maximum tile luma mismatch 0.000% (limit 5%). Movie SHA256: 734a3a917937bcf0605f0d25575ae27e95489c945294c7d8950bb2fbaf848bd0.

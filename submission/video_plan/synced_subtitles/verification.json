@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "movie": "submission/Ledger_demo_final.mp4",
+  "sha256": "fab46a70c94b283213a42cc09da1a49cdc479cc27e6f15337b9b324a42213856",
+  "bytes": 28642735,
+  "duration_seconds": 180,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "decoded_video_frames": 5400,
+  "full_audio_video_decode": "passed",
+  "audio_stream_copied_exactly": true,
+  "original_audio_packet_hash": "SHA256=7228c0d58334c15195c297d3bf810a07d8abee9a4a6d8920d507c9959583f6c6",
+  "original_narrated_source_sha256": "945f602102274466001b35e972a593be2e4160b3bf104c8608fb1874bdc50025",
+  "caption_count": 43,
+  "word_count": 391,
+  "subtitle_text_matches_spoken_script": true,
+  "timing_source": "Original TTS WordBoundary metadata, adjusted by original tempo ratio and original per-scene start; rounded to nearest30fps frame",
+  "caption_timing_rounding_max_seconds": 0.016666666666666666,
+  "visual_comparisons": [
+    {
+      "time": 1.5,
+      "upper_visual_mean_rgb_error": 0.13576860881271344,
+      "subtitle_band_mean_rgb_error": 1.407218957739791,
+      "caption": "narration-caption-01"
+    },
+    {
+      "time": 7.5,
+      "upper_visual_mean_rgb_error": 0.13583715031520882,
+      "subtitle_band_mean_rgb_error": 1.2240503323836658,
+      "caption": "narration-caption-02"
+    },
+    {
+      "time": 12,
+      "upper_visual_mean_rgb_error": 0.15982544490412398,
+      "subtitle_band_mean_rgb_error": 1.294394735280152,
+      "caption": "narration-caption-03"
+    },
+    {
+      "time": 22,
+      "upper_visual_mean_rgb_error": 0.11859198515891778,
+      "subtitle_band_mean_rgb_error": 1.2232327279202277,
+      "caption": "narration-caption-05"
+    },
+    {
+      "time": 32,
+      "upper_visual_mean_rgb_error": 0.09855426681113738,
+      "subtitle_band_mean_rgb_error": 1.2075275997150998,
+      "caption": "narration-caption-08"
+    },
+    {
+      "time": 40,
+      "upper_visual_mean_rgb_error": 0.12034738639348569,
+      "subtitle_band_mean_rgb_error": 1.1944607668566,
+      "caption": "narration-caption-10"
+    },
+    {
+      "time": 49,
+      "upper_visual_mean_rgb_error": 0.15779998194116104,
+      "subtitle_band_mean_rgb_error": 1.2756439933523267,
+      "caption": "narration-caption-12"
+    },
+    {
+      "time": 55,
+      "upper_visual_mean_rgb_error": 0.04552879563961124,
+      "subtitle_band_mean_rgb_error": 1.1665835707502374,
+      "caption": "narration-caption-14"
+    },
+    {
+      "time": 59.5,
+      "upper_visual_mean_rgb_error": 0.09948491266088784,
+      "subtitle_band_mean_rgb_error": 1.3085388473409305,
+      "caption": "narration-caption-15"
+    },
+    {
+      "time": 66.5,
+      "upper_visual_mean_rgb_error": 0.1679197038350407,
+      "subtitle_band_mean_rgb_error": 1.2971554487179489,
+      "caption": "narration-caption-17"
+    },
+    {
+      "time": 75,
+      "upper_visual_mean_rgb_error": 0.027287726556343577,
+      "subtitle_band_mean_rgb_error": 1.0500281932573599,
+      "caption": "narration-caption-19"
+    },
+    {
+      "time": 80.5,
+      "upper_visual_mean_rgb_error": 0.08778996749408984,
+      "subtitle_band_mean_rgb_error": 1.222261544396961,
+      "caption": "narration-caption-20"
+    },
+    {
+      "time": 88.5,
+      "upper_visual_mean_rgb_error": 0.15267578638035198,
+      "subtitle_band_mean_rgb_error": 1.2679620726495726,
+      "caption": "narration-caption-21"
+    },
+    {
+      "time": 95,
+      "upper_visual_mean_rgb_error": 0.18416198778565798,
+      "subtitle_band_mean_rgb_error": 1.3110947886989555,
+      "caption": "narration-caption-23"
+    },
+    {
+      "time": 104.5,
+      "upper_visual_mean_rgb_error": 0.13021284804307853,
+      "subtitle_band_mean_rgb_error": 1.217062856125356,
+      "caption": "narration-caption-26"
+    },
+    {
+      "time": 112,
+      "upper_visual_mean_rgb_error": 0.11039573483057526,
+      "subtitle_band_mean_rgb_error": 1.283267301756885,
+      "caption": "narration-caption-28"
+    },
+    {
+      "time": 117,
+      "upper_visual_mean_rgb_error": 0.046879925137903865,
+      "subtitle_band_mean_rgb_error": 1.2813598053181388,
+      "caption": "narration-caption-29"
+    },
+    {
+      "time": 123,
+      "upper_visual_mean_rgb_error": 0.07853953244024166,
+      "subtitle_band_mean_rgb_error": 1.135067960588794,
+      "caption": "narration-caption-30"
+    },
+    {
+      "time": 130,
+      "upper_visual_mean_rgb_error": 0.09990026595744682,
+      "subtitle_band_mean_rgb_error": 1.1484271130104464,
+      "caption": "narration-caption-32"
+    },
+    {
+      "time": 135,
+      "upper_visual_mean_rgb_error": 0.025201315011820328,
+      "subtitle_band_mean_rgb_error": 1.1250103869895536,
+      "caption": "narration-caption-33"
+    },
+    {
+      "time": 145,
+      "upper_visual_mean_rgb_error": 0.009427329590228526,
+      "subtitle_band_mean_rgb_error": 1.3687841286799618,
+      "caption": "narration-caption-35"
+    },
+    {
+      "time": 153,
+      "upper_visual_mean_rgb_error": 0.07747939650643551,
+      "subtitle_band_mean_rgb_error": 1.3437930318138651,
+      "caption": "narration-caption-37"
+    },
+    {
+      "time": 159,
+      "upper_visual_mean_rgb_error": 0.009846992382453375,
+      "subtitle_band_mean_rgb_error": 1.194826537274454,
+      "caption": "narration-caption-39"
+    },
+    {
+      "time": 165,
+      "upper_visual_mean_rgb_error": 0.07137591935907539,
+      "subtitle_band_mean_rgb_error": 0.9974559294871795,
+      "caption": "narration-caption-40"
+    },
+    {
+      "time": 171,
+      "upper_visual_mean_rgb_error": 0.027501149198844235,
+      "subtitle_band_mean_rgb_error": 1.3502834164292496,
+      "caption": "narration-caption-42"
+    },
+    {
+      "time": 176,
+      "upper_visual_mean_rgb_error": 0.041448729314420805,
+      "subtitle_band_mean_rgb_error": 1.2185430021367523,
+      "caption": "narration-caption-43"
+    },
+    {
+      "time": 179.7,
+      "upper_visual_mean_rgb_error": 0.041501264118728655,
+      "subtitle_band_mean_rgb_error": 0.9961753620607787,
+      "caption": null
+    }
+  ],
+  "max_upper_visual_mean_rgb_error": 0.18416198778565798,
+  "new_voice_or_model_calls": 0,
+  "identical_canonical_alias": "submission/demo.mp4",
+  "visual_review": "27post-export frames inspected across slides and working demos; no clipping or captions over source visuals."
+}

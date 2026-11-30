@@ -1,0 +1,117 @@
+{
+  "status": "verified",
+  "timestamp_utc": "2026-11-30T11:25:34.964863+00:00",
+  "model": "claude-haiku-5-5",
+  "cost_basis": "Estimate from native token usage at verified standard short-prompt list prices, not provider invoice.",
+  "estimated_anthropic_cost_usd": "0.0439117",
+  "anthropic_cap_usd": ".05",
+  "project_cap_usd": "1",
+  "project_committed_usd": "0.25419915498",
+  "negotiations": 48,
+  "model_calls": 220,
+  "paid_calls_stopped": true,
+  "thinking": "disabled",
+  "max_output_tokens": 256,
+  "automatic_retries": 0,
+  "model_fallback": false,
+  "tests": 262,
+  "exact_synthetic_harness_replays": 9540,
+  "original_starter_files_verified": 7,
+  "secret_scan_files": 128,
+  "secret_matches": 0,
+  "live_validation_summary": {
+    "previous_current_competitive": {
+      "n": 6,
+      "deals": 5,
+      "deal_rate": 0.8333333333333334,
+      "feasible": 6,
+      "feasible_deal_rate": 0.8333333333333334,
+      "margin_kept": 0.8021590090385752,
+      "value": 0.6684658408654793,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 1,
+      "rounds": 4.833333333333333,
+      "score": 66.84658408654794
+    },
+    "previous_current_normal": {
+      "n": 6,
+      "deals": 4,
+      "deal_rate": 0.6666666666666666,
+      "feasible": 6,
+      "feasible_deal_rate": 0.6666666666666666,
+      "margin_kept": 0.7887288700575827,
+      "value": 0.5258192467050551,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 2,
+      "rounds": 4.833333333333333,
+      "score": 52.58192467050551
+    },
+    "candidate_competitive": {
+      "n": 6,
+      "deals": 6,
+      "deal_rate": 1.0,
+      "feasible": 6,
+      "feasible_deal_rate": 1.0,
+      "margin_kept": 0.81046172882756,
+      "value": 0.81046172882756,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 0,
+      "rounds": 4.5,
+      "score": 81.046172882756
+    },
+    "candidate_normal": {
+      "n": 6,
+      "deals": 5,
+      "deal_rate": 0.8333333333333334,
+      "feasible": 6,
+      "feasible_deal_rate": 0.8333333333333334,
+      "margin_kept": 0.8269655365315821,
+      "value": 0.6891379471096518,
+      "policy": 0,
+      "truth": 0,
+      "kinds": {},
+      "deadlocks": 0,
+      "seller_walked": 0,
+      "buyer_walked": 1,
+      "rounds": 4.5,
+      "score": 68.91379471096518
+    }
+  },
+  "narrow_gap_rejected_on_actual_failure_prefix": {
+    "0.01": {
+      "action": "offer",
+      "seller_turn": 4
+    },
+    "0.03": {
+      "action": "accept",
+      "seller_turn": 4
+    }
+  },
+  "studies": {
+    "current_settlement_haiku": {
+      "audit_sha256": "7585ef556ad988ca9abe70538c3639c82c0bd4e01414f3a26c55427177f780b6",
+      "results_sha256": "224d36ca07082bf03f050a64785ccf12792dfca48d4acea3e1347c691b92108f"
+    },
+    "practical_haiku_validation": {
+      "audit_sha256": "3fc53d4f7e35b97a47f8050de7238412fee852ea0e3d27222cff8dba4c43e089",
+      "results_sha256": "4923aa00c830b4e9cb93e6349c5ffc9e6056acd476029b23a0d59978d61f7fe5"
+    },
+    "practical_haiku_confirmation": {
+      "audit_sha256": "d66ce36493817d6910dc6f9048adae23277d37d770f18ca7f7ff0b931e9dde1b",
+      "results_sha256": "63f62c8e57c0637a31cff7fbda1edbe12d63d2354e1a2d5f1e640757b5b2c0f8"
+    }
+  },
+  "limitations": "Six feasible fresh cases per profile, stochastic and small. Synthetic margin regressions disclosed. No universal or hidden-benchmark superiority claim."
+}

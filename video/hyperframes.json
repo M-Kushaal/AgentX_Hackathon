@@ -1,0 +1,5 @@
+{
+  "authoringSkill": "hyperframes",
+  "paths": {"blocks": "compositions", "assets": "assets"},
+  "browserGpuMode": "software"
+}

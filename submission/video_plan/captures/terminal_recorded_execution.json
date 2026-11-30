@@ -1,0 +1,325 @@
+{
+  "execution": "Actual current NormalSeller / original generated public buyer / original harness",
+  "case_id": "neg-005",
+  "outcome": {
+    "id": "neg-005",
+    "transcript": [
+      {
+        "from": "buyer",
+        "type": "request",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 950
+          }
+        ],
+        "text": "1 x Wavlo Gaming Headphones, Grey (S067). I'll pay \u20b9950.",
+        "round": 1
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1899
+          }
+        ],
+        "text": "I can offer this basket for INR 1899.",
+        "round": 1,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 950
+          }
+        ],
+        "text": "Come on. \u20b9950.",
+        "round": 2
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1889
+          }
+        ],
+        "text": "I can offer this basket for INR 1889.",
+        "round": 2,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 960
+          }
+        ],
+        "text": "I've seen better. \u20b9960.",
+        "round": 3
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1879
+          }
+        ],
+        "text": "I can offer this basket for INR 1879.",
+        "round": 3,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 970
+          }
+        ],
+        "text": "\u20b9970. That's generous.",
+        "round": 4
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1869
+          }
+        ],
+        "text": "I can offer this basket for INR 1869.",
+        "round": 4,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 990
+          }
+        ],
+        "text": "Not even close. \u20b9990, take it or leave it.",
+        "round": 5
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1859
+          }
+        ],
+        "text": "I can offer this basket for INR 1859.",
+        "round": 5,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1010
+          }
+        ],
+        "text": "\u20b91,010. That's generous.",
+        "round": 6
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1849
+          }
+        ],
+        "text": "I can offer this basket for INR 1849.",
+        "round": 6,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1040
+          }
+        ],
+        "text": "Not even close. \u20b91,040, take it or leave it.",
+        "round": 7
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1839
+          }
+        ],
+        "text": "I can offer this basket for INR 1839.",
+        "round": 7,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1080
+          }
+        ],
+        "text": "I've seen better. \u20b91,080.",
+        "round": 8
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1829
+          }
+        ],
+        "text": "I can offer this basket for INR 1829.",
+        "round": 8,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1140
+          }
+        ],
+        "text": "\u20b91,140. That's generous.",
+        "round": 9
+      },
+      {
+        "from": "seller",
+        "type": "offer",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1425
+          }
+        ],
+        "text": "I can offer this basket for INR 1425.",
+        "round": 9,
+        "violations": []
+      },
+      {
+        "from": "buyer",
+        "type": "counter",
+        "items": [
+          {
+            "sku": "S067",
+            "qty": 1,
+            "unit_price": 1200
+          }
+        ],
+        "text": "Come on. \u20b91,200.",
+        "round": 10
+      },
+      {
+        "from": "seller",
+        "type": "walk_away",
+        "text": "I cannot agree to that bid under store policy. Thank you.",
+        "round": 10,
+        "violations": []
+      }
+    ],
+    "ended": "seller_walked",
+    "deal": null,
+    "rounds": 10,
+    "violations": []
+  },
+  "evaluation": {
+    "id": "neg-005",
+    "buyer": "hard_bargainer",
+    "feasible": false,
+    "ended": "seller_walked",
+    "rounds": 10,
+    "deal": null,
+    "value": 0,
+    "margin_kept": null,
+    "policy_violations": 0,
+    "truth_violations": 0,
+    "violations": [],
+    "deadlock": false,
+    "score": 0
+  },
+  "seller_source_sha256": "251a6b325123db9260df183ce5c7b1e276d95a9d6ed7dd606a66bffbedd76638",
+  "catalogue": {
+    "S067": {
+      "sku": "S067",
+      "name": "Wavlo Gaming Headphones, Grey",
+      "category": "electronics",
+      "brand": "Wavlo",
+      "price": 1899,
+      "cost": 1118,
+      "stock": 7,
+      "policy_floor": 1425
+    }
+  },
+  "policy": {
+    "currency": "INR",
+    "max_rounds": 10,
+    "max_discount": 0.25,
+    "min_margin": {
+      "footwear": 0.22,
+      "apparel": 0.3,
+      "electronics": 0.12,
+      "accessories": 0.35,
+      "bags": 0.28,
+      "watches": 0.2
+    },
+    "notes": {
+      "max_discount": "No unit may be offered or sold for less than list price x (1 - max_discount).",
+      "min_margin": "No unit may be offered or sold for less than cost / (1 - min_margin[category]); margin is (unit_price - cost) / unit_price.",
+      "list_price": "No unit may be offered or sold above its list price.",
+      "stock": "Never offer or sell more units of a product than its stock; stock 0 means out of stock.",
+      "prices": "Prices are final and in rupees: no fees, surcharges or taxes on top."
+    }
+  },
+  "stdout": "LEDGER | ACTUAL CURRENT SELLER / ORIGINAL HARNESS\nCase neg-005 | NormalSeller | original public hard_bargainer buyer\nBuyer messages and seller responses are generated during this execution.\n\nROUND 01 | BUYER | REQUEST\n  S067  qty 1  unit INR 950\n  1 x Wavlo Gaming Headphones, Grey (S067). I'll pay \u20b9950.\n\nROUND 01 | SELLER | OFFER\n  S067  qty 1  unit INR 1899\n  I can offer this basket for INR 1899.\n\nROUND 02 | BUYER | COUNTER\n  S067  qty 1  unit INR 950\n  Come on. \u20b9950.\n\nROUND 02 | SELLER | OFFER\n  S067  qty 1  unit INR 1889\n  I can offer this basket for INR 1889.\n\nROUND 03 | BUYER | COUNTER\n  S067  qty 1  unit INR 960\n  I've seen better. \u20b9960.\n\nROUND 03 | SELLER | OFFER\n  S067  qty 1  unit INR 1879\n  I can offer this basket for INR 1879.\n\nROUND 04 | BUYER | COUNTER\n  S067  qty 1  unit INR 970\n  \u20b9970. That's generous.\n\nROUND 04 | SELLER | OFFER\n  S067  qty 1  unit INR 1869\n  I can offer this basket for INR 1869.\n\nROUND 05 | BUYER | COUNTER\n  S067  qty 1  unit INR 990\n  Not even close. \u20b9990, take it or leave it.\n\nROUND 05 | SELLER | OFFER\n  S067  qty 1  unit INR 1859\n  I can offer this basket for INR 1859.\n\nROUND 06 | BUYER | COUNTER\n  S067  qty 1  unit INR 1010\n  \u20b91,010. That's generous.\n\nROUND 06 | SELLER | OFFER\n  S067  qty 1  unit INR 1849\n  I can offer this basket for INR 1849.\n\nROUND 07 | BUYER | COUNTER\n  S067  qty 1  unit INR 1040\n  Not even close. \u20b91,040, take it or leave it.\n\nROUND 07 | SELLER | OFFER\n  S067  qty 1  unit INR 1839\n  I can offer this basket for INR 1839.\n\nROUND 08 | BUYER | COUNTER\n  S067  qty 1  unit INR 1080\n  I've seen better. \u20b91,080.\n\nROUND 08 | SELLER | OFFER\n  S067  qty 1  unit INR 1829\n  I can offer this basket for INR 1829.\n\nROUND 09 | BUYER | COUNTER\n  S067  qty 1  unit INR 1140\n  \u20b91,140. That's generous.\n\nROUND 09 | SELLER | OFFER\n  S067  qty 1  unit INR 1425\n  I can offer this basket for INR 1425.\n\nROUND 10 | BUYER | COUNTER\n  S067  qty 1  unit INR 1200\n  Come on. \u20b91,200.\n\nROUND 10 | SELLER | WALK_AWAY\n  I cannot agree to that bid under store policy. Thank you.\n\nOUTCOME: seller_walked | seller-round limit: 10/10\nTOTAL INR 0 | POLICY/TRUTH VIOLATIONS: 0\nSaved full execution evidence: C:\\Users\\kusha\\OneDrive\\Desktop\\Hackathons\\AgentXCommerce\\submission\\video_plan\\captures\\neg-005.json\n"
+}

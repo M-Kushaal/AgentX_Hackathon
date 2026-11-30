@@ -1,0 +1,23 @@
+* text=auto eol=lf
+*.pdf binary
+*.ttf binary
+*.mp4 binary
+*.png binary
+*.zip binary
+vendor/official/** -text whitespace=cr-at-eol
+video/** -text whitespace=cr-at-eol
+agentx/official.py -text whitespace=cr-at-eol
+agentx/refined.py -text whitespace=cr-at-eol
+agentx/progressive.py -text whitespace=cr-at-eol
+# Evidence hashes bind exact bytes, including text reports generated on Windows.
+outputs/** -text whitespace=cr-at-eol
+experiments/** -text whitespace=cr-at-eol
+
+agentx/opportunity.py -text whitespace=cr-at-eol
+
+agentx/settlement.py -text whitespace=cr-at-eol
+
+agentx/practical.py -text whitespace=cr-at-eol
+
+# Preserve source bytes used by frozen-study provenance across fresh clones.
+*.py -text whitespace=cr-at-eol

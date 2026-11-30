@@ -1,0 +1,130 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [ 3 0 R ]
+/Count 1
+/Author (Rick\137Roll\040\055\040Kushaal\040Matam\040\046\040Viswa\040Teja)
+/Subject (AgentX\040Challenge\0402\040\055\040Team\040ID\040TM\055549D198773A)
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [ 0 0 595 842 ]
+/Resources <<
+/Font <<
+/F1 4 0 R
+/F2 5 0 R
+>>
+>>
+/Contents 6 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
+endobj
+6 0 obj
+<<
+/Length 4414
+>>
+stream
+0.950 0.965 0.950 rg 0 0 595 842 re f
+0.090 0.376 0.263 rg 40 779 8 28 re f
+BT /F2 32 Tf 0.086 0.216 0.184 rg 60 780 Td (LEDGER) Tj ET
+BT /F2 17 Tf 0.086 0.216 0.184 rg 40 746 Td (Negotiation with a hard economic boundary) Tj ET
+BT /F1 10 Tf 0.280 0.390 0.330 rg 40 724 Td (AgentX Challenge 2  /  official JSON interface  /  INR rupees) Tj ET
+BT /F1 9 Tf 0.280 0.390 0.330 rg 40 701 Td (Rick_Roll  |  TM-549D198773A  |  Kushaal Matam & Viswa Teja) Tj ET
+0.280 0.390 0.330 RG 0.8 w 40 692 m 555 692 l S
+1.000 1.000 1.000 rg 40 610 246 76 re f
+BT /F2 12 Tf 0.086 0.216 0.184 rg 55 665 Td (BUYER MESSAGE) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 55 644 Td (request / counter: SKU, qty, unit price) Tj ET
+BT /F1 9.5 Tf 0.280 0.390 0.330 rg 55 626 Td (Untrusted prose; structured INR prices) Tj ET
+0.086 0.216 0.184 rg 309 610 246 76 re f
+BT /F2 12 Tf 1.000 1.000 1.000 rg 324 665 Td (STORE AUTHORITY) Tj ET
+BT /F1 11 Tf 1.000 1.000 1.000 rg 324 644 Td (Catalogue + category policy) Tj ET
+BT /F1 9.5 Tf 0.760 0.860 0.790 rg 324 626 Td (Cost, list, stock and economic limits) Tj ET
+0.090 0.376 0.263 RG 1.7 w 163 610 m 163 586 l S
+0.090 0.376 0.263 rg 163 586 m 159 593 l 167 593 l h f
+0.090 0.376 0.263 RG 1.7 w 432 610 m 432 586 l S
+0.090 0.376 0.263 rg 432 586 m 428 593 l 436 593 l h f
+1.000 1.000 1.000 rg 40 510 246 76 re f
+BT /F2 12 Tf 0.086 0.216 0.184 rg 55 565 Td (VALIDATE BASKET / BID) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 55 544 Td (Known SKUs, quantities, complete bid) Tj ET
+BT /F1 9.5 Tf 0.280 0.390 0.330 rg 55 526 Td (_wanted / _bid  [agentx/official.py]) Tj ET
+0.860 0.920 0.860 rg 309 510 246 76 re f
+BT /F2 12 Tf 0.086 0.216 0.184 rg 324 565 Td (COMPUTE UNIT FLOORS) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 324 544 Td (max\(ceil\(cost/\(1-margin\)\),) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 324 527 Td (ceil\(list*\(1-discount\)\)\)) Tj ET
+0.090 0.376 0.263 RG 1.7 w 163 510 m 163 486 l S
+0.090 0.376 0.263 rg 163 486 m 159 493 l 167 493 l h f
+0.090 0.376 0.263 RG 1.5 w 309 548 m 286 548 l S
+0.090 0.376 0.263 rg 286 548 m 293 544 l 293 552 l h f
+0.090 0.376 0.263 RG 1.7 w 432 510 m 432 350 l S
+0.090 0.376 0.263 rg 432 350 m 428 357 l 436 357 l h f
+1.000 1.000 1.000 rg 40 376 246 110 re f
+BT /F2 11.5 Tf 0.086 0.216 0.184 rg 55 465 Td (ADAPTIVE NEGOTIATION) Tj ET
+BT /F1 9.5 Tf 0.086 0.216 0.184 rg 55 444 Td (Bid progress; supported ceiling close) Tj ET
+BT /F2 10 Tf 0.090 0.376 0.263 rg 55 423 Td (Stalled quote close; legal quantities) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 55 405 Td (Normal: accept / walk by turn 10) Tj ET
+BT /F2 9.5 Tf 0.640 0.200 0.170 rg 55 389 Td (Competitive: reply to turn10 offer) Tj ET
+0.090 0.376 0.263 RG 1.7 w 163 376 m 163 350 l S
+0.090 0.376 0.263 rg 163 350 m 159 357 l 167 357 l h f
+0.860 0.920 0.860 rg 40 242 515 108 re f
+0.090 0.376 0.263 rg 40 343 515 7 re f
+BT /F2 15 Tf 0.086 0.216 0.184 rg 56 319 Td (CHECK THE PROPOSED ACTION) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 56 297 Td (_legal / _quote: each line stays between its floor and list; qty <= stock.) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 56 277 Td (Numeric finite prices. Whole positive quantities. No bundle cross-subsidy.) Tj ET
+BT /F1 10 Tf 0.086 0.216 0.184 rg 56 257 Td (_accept: the complete current bid, unchanged. Unsafe actions never settle.) Tj ET
+0.090 0.376 0.263 RG 1.7 w 298 242 m 298 218 l S
+0.090 0.376 0.263 rg 298 218 m 294 225 l 302 225 l h f
+0.086 0.216 0.184 rg 40 162 515 56 re f
+BT /F2 11 Tf 1.000 1.000 1.000 rg 55 196 Td (ORIGINAL HARNESS SETTLES THE EXACT QUOTE OR BID) Tj ET
+BT /F1 9.5 Tf 1.000 1.000 1.000 rg 55 178 Td (start\(id\) resets seller state; each official scenario has independent stock.) Tj ET
+BT /F2 9.5 Tf 0.090 0.376 0.263 rg 40 137 Td (SOURCE AND REPRODUCTION) Tj ET
+BT /F1 9.5 Tf 0.086 0.216 0.184 rg 40 120 Td (Entry: official_seller.py  |  agentx/practical.py + agentx/official.py) Tj ET
+BT /F1 9.5 Tf 0.086 0.216 0.184 rg 40 104 Td (Settlement/checker: vendor/official/ps2-selling-to-machines/harness.py) Tj ET
+BT /F1 9.5 Tf 0.086 0.216 0.184 rg 40 88 Td (python scripts/check_submission.py  |  stdlib seller; no model API calls) Tj ET
+0.280 0.390 0.330 RG 0.7 w 40 74 m 555 74 l S
+BT /F1 9 Tf 0.280 0.390 0.330 rg 40 57 Td (Competitive final-offer rejection can deadlock; hidden performance is unknown.) Tj ET
+BT /F1 9 Tf 0.280 0.390 0.330 rg 40 42 Td (Separate paise/SQLite shop: atomic settlement; not the official rupee protocol.) Tj ET
+
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000278 00000 n 
+0000000416 00000 n 
+0000000486 00000 n 
+0000000561 00000 n 
+trailer
+<<
+/Size 7
+/Root 1 0 R
+/Info 2 0 R
+>>
+startxref
+5027
+%%EOF

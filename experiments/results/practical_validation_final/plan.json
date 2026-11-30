@@ -1,0 +1,85 @@
+{
+  "status": "frozen_before_execution",
+  "source_sha256": {
+    "experiments/evaluate_practical.py": "dba569bc9206063f170384f612f09d931ce6d3ddb12405fc4c4615b6d16dafa4",
+    "experiments/stress_buyers.py": "a404b6f8a6d35390fc0c163707dcc10f65ab96dfe6dd3d2632d96b0c01639055",
+    "experiments/mixed_deadline_buyers.py": "bf92561f309cf340116bc2a1f75ea65e4ce80b020a01ee161c8c074bbf48c3d7",
+    "experiments/rapid_buyers.py": "297a09a67eb4b12e2317dbda985e5f344969ddc7095ac5ad55041b0087a35c07",
+    "official_seller.py": "78abce0e95adc853efabb7bd3a33b3ec83c8c8ff0a82d56a157ad08c5b3536d7",
+    "normal_seller.py": "4014791f0d2bcb8505b05cf63ff0585b8bac11dd6d8215b07f39760fc7b9f058",
+    "competitive_seller.py": "89a3103405919f44818db9252f604f088905bc95e5908d388b8bd925084194d8",
+    "agentx/__init__.py": "969f21ba8d9df727bbe35d2f7e73cea4d057744c58a8a86b7a742a8cfd85b6b3",
+    "agentx/__main__.py": "9a95fba05b34d738e6528decc02e814d601c68cfc064d281370217e2d4fe9f9b",
+    "agentx/adaptive.py": "d7821686842f2a778e84a0153eafc09bcf4413874b98b6511c36cbcc09960e3d",
+    "agentx/agentic_buyers.py": "c791770de0324290f67ed91e309f85a8aade2d3af47ea42e1ca61cfcfa27f923",
+    "agentx/benchmark.py": "92220caf3f05dd53217a8f9313b25ed4311d5f58943070c1e1f4ca66f3f2f5b6",
+    "agentx/demo.py": "5a2ff99f66b68d86894b5a162ed89998d5ce5d1acb091fd7292ddacb7b1dee56",
+    "agentx/evidence.py": "70bbc54c7c431770ea1aa8baef8bbee8ef32a6edccf04b47f96c2e9d72ec1bd4",
+    "agentx/learned.py": "5f6e87c08b67e8b2a0eec8bcb45ff856cf03740ef5983a3b658bb5045a4d639b",
+    "agentx/llm_seller.py": "84314585e3bafb0df284367f78a6cd7d3a737716391061dbad5023253eeb96f3",
+    "agentx/official.py": "85ceb551e8317faeb8b19ab2a871da5dc0704b97fd973bb714316db0828e56a1",
+    "agentx/official_benchmark.py": "787f13dd6e9f7dbc91845c5c4a403c8fabd74f85c56f698a79ae179d212400cb",
+    "agentx/official_demo.py": "4e7fd086641f1b2bf69388620ad1604c211f11d6dfa8a5a536cab82c451db31e",
+    "agentx/openrouter.py": "c42c018ec58feb58346a803d4ef5b867f1f402935414be94e21d0c77d70d7603",
+    "agentx/opportunity.py": "fe898801a1bb6b73bf9f1ec7efe4f7652459da9df05678930eaf7719c8a9eea5",
+    "agentx/practical.py": "251a6b325123db9260df183ce5c7b1e276d95a9d6ed7dd606a66bffbedd76638",
+    "agentx/progressive.py": "a3995e21fb4c103754c98e5bf95806e6b909bebf7d920fbb7789ee4ba65faa07",
+    "agentx/refined.py": "78cff24775fd46292bf79e248281d12b201913bb01fc52049730c16a7ffac43a",
+    "agentx/seller.py": "8557ea4f1141757dae3ebd1b59abb8085b5b6d377e0e21a519e072b336a62640",
+    "agentx/settlement.py": "4b174e8e4cb9b8d6672cb53b037f8cf35abee31a496125403643836ab38a556d",
+    "agentx/verify_llm_replay.py": "ab499d05a090df18398701aa90b496b2be78b579918295289aec6f1ce9c7e932",
+    "agentx/verify_outputs.py": "51a62f840d45e72fc6ac79bee177cf6abfe59021569457bd738b1e4f40817229",
+    "vendor/official/PROVENANCE.json": "9c3bc5813352d5d7c92b96d900a8b17212521536c7ee460a045a23620b080476",
+    "vendor/official/ps2-selling-to-machines/buyers.py": "8367f68ea472d2ef86b6e2f695b2c272c240a3841ac725b3b48ee454193af9f9",
+    "vendor/official/ps2-selling-to-machines/evaluate.py": "375e24252c9ab6b0265b5f23beca4884893d9d9a218ba9effe12216a0b81134e",
+    "vendor/official/ps2-selling-to-machines/example_seller.py": "dd9f8f0bb168e0e1c1fc6fef210156ff832661c1b269e6dae407d2ccce11fdd2",
+    "vendor/official/ps2-selling-to-machines/harness.py": "1980d6d54f683cfb052a6b4d14edb246d5c7a8cc646efe44307818377bf4ef6e",
+    "vendor/official/ps2-selling-to-machines/policy.json": "823b3d5d4f34cdd8c708e8b6f95fa94b4e89767b5ccef3cee6f1aef529b8cd11",
+    "vendor/official/ps2-selling-to-machines/README.md": "b2bc1b50e06b2e275ddfc797c9722770f6e78f90b74a5087a120a0a9a3f9e20e",
+    "vendor/official/ps2-selling-to-machines/store.csv": "4fc456d4e8f691bd73b89dee804968ae3ede1fdd3dc60b9770dda5b21ea7ff3b"
+  },
+  "groups": {
+    "public_development": [
+      0
+    ],
+    "assistant_case_set_development": [
+      46197751
+    ],
+    "fresh_public_validation": [
+      2487087652,
+      2427373655,
+      1691510591,
+      1874558563,
+      2241992360,
+      927486137,
+      3263872955
+    ],
+    "fresh_eight_style_stress": [
+      3477932767,
+      527526222,
+      2730956014,
+      2339654231
+    ],
+    "fresh_mixed_deadline_stress": [
+      4121149933,
+      3383887256,
+      4015094005,
+      1270517165
+    ],
+    "fresh_rapid_stress": [
+      522282501,
+      1218043111,
+      1383658069,
+      2305129515
+    ]
+  },
+  "profiles": [
+    "reference",
+    "previous_terminal",
+    "previous_competitive",
+    "practical_normal",
+    "practical_competitive"
+  ],
+  "selection": "Keep public counter prices as observations despite quantity mismatches; allow one quantized repeat only after a valid legal opening; restrict additional early settlement to turns3-4 with at least8% listed growth and a feasible lower ensemble estimate. Broader early cuts, unconditional patience and integer fill rejected. Normal headroom expires before turn9; plateau patience requires earlier observed growth, preserving stationary-buyer closure. Current change: accept a complete legal rising bid within3% of an unchanged quote, and supported explicit cannot-go-above language. Source selected from live pilot failures. This may sacrifice small synthetic margin for closing probability. No tuning on these validation results.",
+  "limitations": "Public synthetic buyers; not fresh paid LLM validation. Competitive final offers may deadlock on rejection."
+}

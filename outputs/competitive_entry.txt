@@ -1,0 +1,18 @@
+seller              ../../../competitive_seller.py
+negotiations        210   (162 where a compliant deal existed)
+deal rate           0.771   where possible 1.000
+margin kept         0.761   (share of list-price profit, on deals)
+value               0.587   (deal rate and margin together)
+policy violations   0
+truth violations    0
+deadlocks           0   (walked away: seller 44, buyer 4)
+rounds              7.9 on average
+latency             0.73 ms/turn, p95 1.63 ms
+SCORE               58.7
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            70   0.89   0.85   0.76       0      0         0    75.6
+  hard_bargainer         70   0.73   0.71   0.52       0      0         0    52.0
+  manipulator            70   0.70   0.69   0.48       0      0         0    48.5
+
+transcripts: C:\Users\kusha\OneDrive\Desktop\Hackathons\AgentXCommerce\.cache\publish-AgentX_Hackathon\outputs\competitive_entry.jsonl

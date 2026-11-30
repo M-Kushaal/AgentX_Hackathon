@@ -1,0 +1,45 @@
+{
+  "status": "verified",
+  "scope": "Source and recorded-replay verification; no model inference calls",
+  "original_files_verified": 7,
+  "exact_promoted_harness_replays": 9540,
+  "tests": 262,
+  "entries": {
+    "normal": {
+      "score": 38.64956284175302,
+      "rows": 210,
+      "transcript_sha256": "854147a3992e8c577d25027b15ffffb4e4601f8b08851a42ba6d7d6a18730fa6",
+      "entry_sha256": "81f2b24f606ea0dc8ff810cd86d92e89800efe9c3e893183944282870fb4ebea"
+    },
+    "competitive": {
+      "score": 58.691484353208565,
+      "rows": 210,
+      "transcript_sha256": "001defd83aa02c73f0afccd4fbc883ff141a13c32f95172db22aa1d319018e4f",
+      "entry_sha256": "4f74e989d26a51e6f392cea6b337384ba06c27dcf396db95f0c8fcad91fd0084"
+    }
+  },
+  "normal_maximum_seller_turns": 10,
+  "competitive_maximum_seller_turns": 10,
+  "competitive_final_buyer_response_allowed": true,
+  "competitive_rejection_risk": "Can still deadlock; explicit regression retained",
+  "fresh_public_cases_per_profile": 1470,
+  "independent_stress_cases_per_profile": 960,
+  "mixed_deadline_stress_cases_per_profile": 960,
+  "rapid_stress_cases_per_profile": 960,
+  "runtime_sha256": {
+    "agentx/practical.py": "251a6b325123db9260df183ce5c7b1e276d95a9d6ed7dd606a66bffbedd76638",
+    "agentx/settlement.py": "4b174e8e4cb9b8d6672cb53b037f8cf35abee31a496125403643836ab38a556d",
+    "agentx/opportunity.py": "fe898801a1bb6b73bf9f1ec7efe4f7652459da9df05678930eaf7719c8a9eea5",
+    "agentx/progressive.py": "a3995e21fb4c103754c98e5bf95806e6b909bebf7d920fbb7789ee4ba65faa07",
+    "agentx/refined.py": "78cff24775fd46292bf79e248281d12b201913bb01fc52049730c16a7ffac43a",
+    "agentx/learned.py": "5f6e87c08b67e8b2a0eec8bcb45ff856cf03740ef5983a3b658bb5045a4d639b",
+    "agentx/adaptive.py": "d7821686842f2a778e84a0153eafc09bcf4413874b98b6511c36cbcc09960e3d",
+    "agentx/official.py": "85ceb551e8317faeb8b19ab2a871da5dc0704b97fd973bb714316db0828e56a1",
+    "agentx/seller.py": "8557ea4f1141757dae3ebd1b59abb8085b5b6d377e0e21a519e072b336a62640"
+  },
+  "study_plan_sha256": "8b9b18d37f2f648479c445813e7a9fb3c592c20f38a35b73380e96b420b9d943",
+  "study_report_sha256": "03665cb6ab6a68e6c610ded8c8452a821d579adeebefd383f79819b2c927edc3",
+  "verifier_sha256": "1c54610e1351a6550b98a203627a1dccbc186f9bbceb7f092fb1e07956a8b5f9",
+  "live_model_status": "Fresh native Anthropic Haiku5.5 pilot and independent validation/confirmation are retained; see their audits. Costs are usage-derived estimates, under persistent provider cap USD0.05.",
+  "release_status": "Architecture and method updated; old movie/upload archive remain stale and blocked."
+}

@@ -1,0 +1,6 @@
+gsap.min.js was copied from an existing local cached project asset.
+Its original upstream version/license header is preserved in the file.
+GSAP is a third-party runtime, not original team code. See https://gsap.com/standard-license/.
+All composition HTML is generated from this project's actual local demo evidence.
+DejaVu fonts are copied unchanged from the installed Matplotlib font distribution.
+Their original Bitstream/DejaVu license accompanies them at fonts/LICENSE_DEJAVU.

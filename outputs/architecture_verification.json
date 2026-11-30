@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "pages": 1,
+  "renderer": "Windows.Data.Pdf / native WinRT",
+  "pdf_sha256": "7e68a64c1ef973b6e7ce8edfb7d8d547e5aa5cc0c532d04f3be4021627599ff3",
+  "raster_sha256": "cb6d9b3d49a404d3faf71f97b6252a9e7c04275adf9f68514dfad7e90309348c",
+  "raster_dimensions": [
+    1785,
+    2526
+  ],
+  "review": "Actual practical-method PDF inspected; ceiling/stalled closing, policy gates and final-turn behavior visible without clipping."
+}

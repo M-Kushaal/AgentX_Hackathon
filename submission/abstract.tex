@@ -1,0 +1,57 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[top=17mm,bottom=17mm,left=21mm,right=21mm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{Arial}
+\definecolor{LedgerTeal}{HTML}{00766E}
+\definecolor{LedgerInk}{HTML}{152D35}
+\definecolor{LedgerMuted}{HTML}{577078}
+\definecolor{LedgerPale}{HTML}{ECF6F3}
+\input{team_details.tex}
+\hypersetup{pdftitle={Ledger - AgentX Challenge 2 Abstract},pdfsubject={Selling to Machines - \TeamID},pdfauthor={\TeamName: \TeamMembers}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6.0pt}
+\linespread{1.04}
+\hyphenpenalty=7000
+\emergencystretch=2em
+\begin{document}
+{\color{LedgerMuted}\fontsize{8.8}{11}\selectfont\addfontfeatures{LetterSpace=3}TECHFEST, IIT BOMBAY \enspace / \enspace AGENTX 2026--27}\par
+\vspace{2mm}
+{\color{LedgerTeal}\fontsize{28}{31}\selectfont\bfseries Ledger}\par
+\vspace{-1mm}
+{\color{LedgerInk}\fontsize{14}{18}\selectfont\bfseries Autonomous Selling with Margin Discipline}\par
+{\color{LedgerMuted}\fontsize{10}{13}\selectfont Challenge 2: Selling to Machines}\par
+\vspace{1mm}
+{\color{LedgerTeal}\rule{\textwidth}{1.0pt}}\par
+\vspace{1mm}
+\begingroup
+\setlength{\fboxsep}{3mm}
+\colorbox{LedgerPale}{\parbox{\dimexpr\textwidth-6mm\relax}{%
+\fontsize{9.5}{13}\selectfont\color{LedgerInk}
+\begin{tabular*}{\linewidth}{@{}p{.55\linewidth}@{\extracolsep{\fill}}p{.40\linewidth}@{}}
+\textbf{Team name} & \textbf{Team ID}\\
+\TeamName & \TeamID
+\end{tabular*}\par\vspace{1.5mm}
+\textbf{Members}\quad\TeamMembers
+}}
+\endgroup\par
+\vspace{1mm}
+{\color{LedgerTeal}\fontsize{10}{12}\selectfont\bfseries ABSTRACT}\par
+\vspace{-1mm}
+\color{LedgerInk}
+Ledger is an autonomous seller agent for AgentX Challenge 2: Selling to Machines. It negotiates prices and bundles with AI buyers while protecting store margins, respecting stock limits, and grounding its statements in catalogue data. It addresses a central risk in agentic commerce: closing profitable transactions without accepting unsafe bids or following fabricated buyer instructions.
+
+Ledger combines an ensemble of concession-curve forecasts with an independent policy layer. The forecasts estimate how buyer bids may evolve, while reciprocal pricing balances margin retention against buyer departure. Early settlement opportunities, repeated bids, and supported statements of a buyer's price ceiling inform closing decisions. When the seller would repeat an unchanged quote despite a nearby, rising legal bid, it can accept that bid to avoid an unnecessary stalemate. Forecasts remain uncertain estimates; they never authorize policy exceptions.
+
+Every quoted or accepted product is independently checked against category margin, maximum discount, list price, available stock, and quantity constraints. Acceptance preserves the buyer's complete legal bid rather than filtering unsafe lines. Normal mode can also offer smaller bundles with partial quantities. Buyer identity and negotiation identifiers do not influence pricing, and state resets between negotiations.
+
+The repository includes two documented variants. NormalSeller accepts a legal bid or walks away by seller turn ten. CompetitiveSeller can make a tenth offer and receive the final buyer response supported by the supplied harness; rejection can still cause deadlock.
+
+On the unchanged official evaluator's default 210-negotiation public benchmark, NormalSeller scores 38.65 with 112 deals, and CompetitiveSeller scores 58.69 with 162 deals. Both record zero policy violations, truthfulness violations, and deadlocks in that run. Verification includes 262 passing tests, 9,540 exact synthetic negotiation replays, and fresh LLM-buyer experiments. Across two fresh comparisons covering six feasible cases per variant, CompetitiveSeller closes six and NormalSeller five. These small studies do not establish performance on the organizers' hidden buyers, and synthetic testing exposes remaining weaknesses against short-deadline buyers.
+
+The standard-library seller runs locally without an external model API or per-negotiation model fees. Development testing with Claude Haiku 5.5 covered 48 negotiations at an estimated API cost of US\$0.044. Ledger demonstrates a practical architecture for automated selling that combines adaptive negotiation, explicit economic constraints, and reproducible evidence.
+\vfill
+{\color{LedgerMuted}\fontsize{8}{10}\selectfont AgentX Challenge 2 \hfill Submission abstract}
+\end{document}

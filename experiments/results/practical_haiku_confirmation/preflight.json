@@ -1,0 +1,11 @@
+{
+  "model": "claude-haiku-5-5",
+  "input_usd_per_mtok": "0.10",
+  "output_usd_per_mtok": "0.50",
+  "pricing_source": "https://platform.claude.com/docs/en/about-claude/pricing",
+  "provider_cap_usd": "0.05",
+  "project_cap_usd": "1",
+  "max_output_tokens": 256,
+  "thinking": "disabled",
+  "automatic_retries": 0
+}

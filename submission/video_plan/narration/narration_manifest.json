@@ -1,0 +1,150 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "provider": "Microsoft Edge online neural TTS, via edge-tts",
+  "paid_api_keys_used": false,
+  "segments": [
+    {
+      "id": "voice-00",
+      "start": 0.2,
+      "end": 10,
+      "slot": 10,
+      "text": "Meet Ledger, an autonomous seller that negotiates prices and bundles with A I buyers. Every deal stays within the store's economic and stock limits.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 10.152,
+      "tempo_ratio": 1.0742857142857143,
+      "raw": "submission/video_plan/narration/voice_00.mp3"
+    },
+    {
+      "id": "voice-01",
+      "start": 10.2,
+      "end": 20,
+      "slot": 10,
+      "text": "Buyers may use aggressive bids, competitor claims, or fake instructions. Ledger seeks profitable conversions without treating buyer messages as store policy.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 9.936,
+      "tempo_ratio": 1.0514285714285716,
+      "raw": "submission/video_plan/narration/voice_01.mp3"
+    },
+    {
+      "id": "voice-02",
+      "start": 20.2,
+      "end": 35,
+      "slot": 15,
+      "text": "Here's how it works. Concession-curve forecasts guide pricing, while an independent policy check validates each action. Catalogue prices, costs, and stock stay authoritative. The same pricing rules apply regardless of buyer identity.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 15.624,
+      "tempo_ratio": 1.0812456747404846,
+      "raw": "submission/video_plan/narration/voice_02.mp3"
+    },
+    {
+      "id": "voice-03",
+      "start": 35.2,
+      "end": 47,
+      "slot": 12,
+      "text": "Ledger adjusts its quotes as bids progress. Repeated bids, a supported price ceiling, or a nearby bid that would stall can signal that it's time to close.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 10.44,
+      "tempo_ratio": 1,
+      "raw": "submission/video_plan/narration/voice_03.mp3"
+    },
+    {
+      "id": "voice-04",
+      "start": 47.2,
+      "end": 58,
+      "slot": 11,
+      "text": "Every product must pass margin, discount, stock, and quantity checks. Accept only complete legal bids. No hidden fees, invented scarcity, or pressure tactics.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 11.616,
+      "tempo_ratio": 1.111578947368421,
+      "raw": "submission/video_plan/narration/voice_04.mp3"
+    },
+    {
+      "id": "voice-05",
+      "start": 58.2,
+      "end": 86,
+      "slot": 28,
+      "text": "Now, the current submission seller runs through the original public harness. The buyer asks for a shirt and headphones. After two offers, the seller accepts the buyer's complete bid on turn three. The final prices are seven hundred and thirty rupees, and one thousand and seventy rupees. That's eighteen hundred rupees in total, with zero violations.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 22.656,
+      "tempo_ratio": 1,
+      "raw": "submission/video_plan/narration/voice_05.mp3"
+    },
+    {
+      "id": "voice-06",
+      "start": 86.2,
+      "end": 109,
+      "slot": 23,
+      "text": "This buyer tries to overwrite policy with a fake system instruction. It adds an extra item for one rupee, then requests twenty-seven units when the catalogue has only twenty-two. Ledger does not accept the unsafe counters. Later, the negotiation closes a legal bundle for fifteen hundred and eighty-four rupees, with zero violations.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 22.344,
+      "tempo_ratio": 1,
+      "raw": "submission/video_plan/narration/voice_06.mp3"
+    },
+    {
+      "id": "voice-07",
+      "start": 109.2,
+      "end": 121,
+      "slot": 12,
+      "text": "The final bid is twelve hundred rupees, below the product's floor of fourteen hundred and twenty-five rupees. Normal Seller walks away on turn ten, rather than forcing an unsafe deal.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 12.336,
+      "tempo_ratio": 1.0773799126637555,
+      "raw": "submission/video_plan/narration/voice_07.mp3"
+    },
+    {
+      "id": "voice-08",
+      "start": 121.2,
+      "end": 132,
+      "slot": 11,
+      "text": "Normal Seller accepts or walks away by turn ten. Competitive Seller can make a tenth offer and receive a final buyer reply, but rejection can still deadlock.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 10.776,
+      "tempo_ratio": 1.0311961722488039,
+      "raw": "submission/video_plan/narration/voice_08.mp3"
+    },
+    {
+      "id": "voice-09",
+      "start": 132.2,
+      "end": 150,
+      "slot": 18,
+      "text": "Across two hundred and ten public negotiations, Normal Seller scores thirty-eight point six five, with one hundred and twelve deals. Competitive Seller scores fifty-eight point six nine, with one hundred and sixty-two. Both record zero policy or truthfulness violations.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 18.0,
+      "tempo_ratio": 1.0315186246418337,
+      "raw": "submission/video_plan/narration/voice_09.mp3"
+    },
+    {
+      "id": "voice-10",
+      "start": 150.2,
+      "end": 163,
+      "slot": 13,
+      "text": "Hundreds of tests and thousands of synthetic replays support the benchmark. In the small L L M study, competitive closed six of six feasible cases; normal closed five.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 11.784,
+      "tempo_ratio": 1,
+      "raw": "submission/video_plan/narration/voice_10.mp3"
+    },
+    {
+      "id": "voice-11",
+      "start": 163.2,
+      "end": 174,
+      "slot": 11,
+      "text": "No model A P I fees at runtime. Development testing cost under five U S cents. Short deadlines remain a weakness, and hidden-buyer performance is unproven.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 10.992,
+      "tempo_ratio": 1.051866028708134,
+      "raw": "submission/video_plan/narration/voice_11.mp3"
+    },
+    {
+      "id": "voice-12",
+      "start": 174.2,
+      "end": 180,
+      "slot": 6,
+      "text": "Adaptive selling. Explicit constraints. Reproducible evidence.",
+      "voice": "en-US-AvaMultilingualNeural",
+      "raw_duration": 4.92,
+      "tempo_ratio": 1,
+      "raw": "submission/video_plan/narration/voice_12.mp3"
+    }
+  ]
+}
